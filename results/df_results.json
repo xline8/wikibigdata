@@ -1,0 +1,3575 @@
+{
+  "question": "Soal 3",
+  "total_input_lines": 54432,
+  "malformed_json_rows": 0,
+  "valid_rows": 54432,
+  "queries": {
+    "per_minute_top5": {
+      "sql": "\nWITH top5 AS (\n    SELECT wiki\n    FROM events\n    WHERE type = 'edit'\n    GROUP BY wiki\n    ORDER BY COUNT(*) DESC\n    LIMIT 5\n)\nSELECT date_trunc('minute', e.event_time) AS minute_utc,\n       e.wiki,\n       COUNT(*) AS total_edits\nFROM events e\nJOIN top5 t ON e.wiki = t.wiki\nWHERE e.type = 'edit'\nGROUP BY date_trunc('minute', e.event_time), e.wiki\nORDER BY minute_utc DESC, total_edits DESC\n",
+      "seconds": 109.209,
+      "rows": [
+        {
+          "minute_utc": "2026-11-24 13:07:00",
+          "wiki": "commonswiki",
+          "total_edits": 421
+        },
+        {
+          "minute_utc": "2026-11-24 13:07:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 372
+        },
+        {
+          "minute_utc": "2026-11-24 13:07:00",
+          "wiki": "arwiki",
+          "total_edits": 74
+        },
+        {
+          "minute_utc": "2026-11-24 13:07:00",
+          "wiki": "enwiki",
+          "total_edits": 67
+        },
+        {
+          "minute_utc": "2026-11-24 13:07:00",
+          "wiki": "dewiki",
+          "total_edits": 20
+        },
+        {
+          "minute_utc": "2026-11-24 13:06:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 359
+        },
+        {
+          "minute_utc": "2026-11-24 13:06:00",
+          "wiki": "commonswiki",
+          "total_edits": 289
+        },
+        {
+          "minute_utc": "2026-11-24 13:06:00",
+          "wiki": "arwiki",
+          "total_edits": 89
+        },
+        {
+          "minute_utc": "2026-11-24 13:06:00",
+          "wiki": "enwiki",
+          "total_edits": 76
+        },
+        {
+          "minute_utc": "2026-11-24 13:06:00",
+          "wiki": "dewiki",
+          "total_edits": 13
+        },
+        {
+          "minute_utc": "2026-11-24 13:05:00",
+          "wiki": "commonswiki",
+          "total_edits": 380
+        },
+        {
+          "minute_utc": "2026-11-24 13:05:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 351
+        },
+        {
+          "minute_utc": "2026-11-24 13:05:00",
+          "wiki": "enwiki",
+          "total_edits": 93
+        },
+        {
+          "minute_utc": "2026-11-24 13:05:00",
+          "wiki": "arwiki",
+          "total_edits": 92
+        },
+        {
+          "minute_utc": "2026-11-24 13:05:00",
+          "wiki": "dewiki",
+          "total_edits": 16
+        },
+        {
+          "minute_utc": "2026-11-24 13:04:00",
+          "wiki": "commonswiki",
+          "total_edits": 409
+        },
+        {
+          "minute_utc": "2026-11-24 13:04:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 380
+        },
+        {
+          "minute_utc": "2026-11-24 13:04:00",
+          "wiki": "enwiki",
+          "total_edits": 81
+        },
+        {
+          "minute_utc": "2026-11-24 13:04:00",
+          "wiki": "arwiki",
+          "total_edits": 73
+        },
+        {
+          "minute_utc": "2026-11-24 13:04:00",
+          "wiki": "dewiki",
+          "total_edits": 16
+        },
+        {
+          "minute_utc": "2026-11-24 13:03:00",
+          "wiki": "commonswiki",
+          "total_edits": 411
+        },
+        {
+          "minute_utc": "2026-11-24 13:03:00",
+          "wiki": "enwiki",
+          "total_edits": 118
+        },
+        {
+          "minute_utc": "2026-11-24 13:03:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 101
+        },
+        {
+          "minute_utc": "2026-11-24 13:03:00",
+          "wiki": "arwiki",
+          "total_edits": 78
+        },
+        {
+          "minute_utc": "2026-11-24 13:03:00",
+          "wiki": "dewiki",
+          "total_edits": 19
+        },
+        {
+          "minute_utc": "2026-11-24 13:02:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 377
+        },
+        {
+          "minute_utc": "2026-11-24 13:02:00",
+          "wiki": "commonswiki",
+          "total_edits": 294
+        },
+        {
+          "minute_utc": "2026-11-24 13:02:00",
+          "wiki": "enwiki",
+          "total_edits": 109
+        },
+        {
+          "minute_utc": "2026-11-24 13:02:00",
+          "wiki": "arwiki",
+          "total_edits": 84
+        },
+        {
+          "minute_utc": "2026-11-24 13:02:00",
+          "wiki": "dewiki",
+          "total_edits": 17
+        },
+        {
+          "minute_utc": "2026-11-24 13:01:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 366
+        },
+        {
+          "minute_utc": "2026-11-24 13:01:00",
+          "wiki": "commonswiki",
+          "total_edits": 246
+        },
+        {
+          "minute_utc": "2026-11-24 13:01:00",
+          "wiki": "enwiki",
+          "total_edits": 109
+        },
+        {
+          "minute_utc": "2026-11-24 13:01:00",
+          "wiki": "arwiki",
+          "total_edits": 89
+        },
+        {
+          "minute_utc": "2026-11-24 13:01:00",
+          "wiki": "dewiki",
+          "total_edits": 19
+        },
+        {
+          "minute_utc": "2026-11-24 13:00:00",
+          "wiki": "commonswiki",
+          "total_edits": 236
+        },
+        {
+          "minute_utc": "2026-11-24 13:00:00",
+          "wiki": "enwiki",
+          "total_edits": 112
+        },
+        {
+          "minute_utc": "2026-11-24 13:00:00",
+          "wiki": "arwiki",
+          "total_edits": 86
+        },
+        {
+          "minute_utc": "2026-11-24 13:00:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 72
+        },
+        {
+          "minute_utc": "2026-11-24 13:00:00",
+          "wiki": "dewiki",
+          "total_edits": 16
+        },
+        {
+          "minute_utc": "2026-11-24 12:59:00",
+          "wiki": "commonswiki",
+          "total_edits": 265
+        },
+        {
+          "minute_utc": "2026-11-24 12:59:00",
+          "wiki": "arwiki",
+          "total_edits": 85
+        },
+        {
+          "minute_utc": "2026-11-24 12:59:00",
+          "wiki": "enwiki",
+          "total_edits": 74
+        },
+        {
+          "minute_utc": "2026-11-24 12:59:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 52
+        },
+        {
+          "minute_utc": "2026-11-24 12:59:00",
+          "wiki": "dewiki",
+          "total_edits": 12
+        },
+        {
+          "minute_utc": "2026-11-24 12:58:00",
+          "wiki": "commonswiki",
+          "total_edits": 399
+        },
+        {
+          "minute_utc": "2026-11-24 12:58:00",
+          "wiki": "arwiki",
+          "total_edits": 96
+        },
+        {
+          "minute_utc": "2026-11-24 12:58:00",
+          "wiki": "enwiki",
+          "total_edits": 92
+        },
+        {
+          "minute_utc": "2026-11-24 12:58:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 72
+        },
+        {
+          "minute_utc": "2026-11-24 12:58:00",
+          "wiki": "dewiki",
+          "total_edits": 15
+        },
+        {
+          "minute_utc": "2026-11-24 12:57:00",
+          "wiki": "commonswiki",
+          "total_edits": 402
+        },
+        {
+          "minute_utc": "2026-11-24 12:57:00",
+          "wiki": "arwiki",
+          "total_edits": 105
+        },
+        {
+          "minute_utc": "2026-11-24 12:57:00",
+          "wiki": "enwiki",
+          "total_edits": 87
+        },
+        {
+          "minute_utc": "2026-11-24 12:57:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 77
+        },
+        {
+          "minute_utc": "2026-11-24 12:57:00",
+          "wiki": "dewiki",
+          "total_edits": 11
+        },
+        {
+          "minute_utc": "2026-11-24 12:56:00",
+          "wiki": "commonswiki",
+          "total_edits": 426
+        },
+        {
+          "minute_utc": "2026-11-24 12:56:00",
+          "wiki": "enwiki",
+          "total_edits": 125
+        },
+        {
+          "minute_utc": "2026-11-24 12:56:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 77
+        },
+        {
+          "minute_utc": "2026-11-24 12:56:00",
+          "wiki": "arwiki",
+          "total_edits": 70
+        },
+        {
+          "minute_utc": "2026-11-24 12:56:00",
+          "wiki": "dewiki",
+          "total_edits": 11
+        },
+        {
+          "minute_utc": "2026-11-24 12:55:00",
+          "wiki": "commonswiki",
+          "total_edits": 404
+        },
+        {
+          "minute_utc": "2026-11-24 12:55:00",
+          "wiki": "enwiki",
+          "total_edits": 146
+        },
+        {
+          "minute_utc": "2026-11-24 12:55:00",
+          "wiki": "arwiki",
+          "total_edits": 94
+        },
+        {
+          "minute_utc": "2026-11-24 12:55:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 89
+        },
+        {
+          "minute_utc": "2026-11-24 12:55:00",
+          "wiki": "dewiki",
+          "total_edits": 12
+        },
+        {
+          "minute_utc": "2026-11-24 12:54:00",
+          "wiki": "commonswiki",
+          "total_edits": 400
+        },
+        {
+          "minute_utc": "2026-11-24 12:54:00",
+          "wiki": "enwiki",
+          "total_edits": 121
+        },
+        {
+          "minute_utc": "2026-11-24 12:54:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 93
+        },
+        {
+          "minute_utc": "2026-11-24 12:54:00",
+          "wiki": "arwiki",
+          "total_edits": 62
+        },
+        {
+          "minute_utc": "2026-11-24 12:54:00",
+          "wiki": "dewiki",
+          "total_edits": 14
+        },
+        {
+          "minute_utc": "2026-11-24 12:53:00",
+          "wiki": "commonswiki",
+          "total_edits": 387
+        },
+        {
+          "minute_utc": "2026-11-24 12:53:00",
+          "wiki": "enwiki",
+          "total_edits": 139
+        },
+        {
+          "minute_utc": "2026-11-24 12:53:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 89
+        },
+        {
+          "minute_utc": "2026-11-24 12:53:00",
+          "wiki": "arwiki",
+          "total_edits": 75
+        },
+        {
+          "minute_utc": "2026-11-24 12:53:00",
+          "wiki": "dewiki",
+          "total_edits": 11
+        },
+        {
+          "minute_utc": "2026-11-24 12:52:00",
+          "wiki": "commonswiki",
+          "total_edits": 375
+        },
+        {
+          "minute_utc": "2026-11-24 12:52:00",
+          "wiki": "enwiki",
+          "total_edits": 121
+        },
+        {
+          "minute_utc": "2026-11-24 12:52:00",
+          "wiki": "arwiki",
+          "total_edits": 82
+        },
+        {
+          "minute_utc": "2026-11-24 12:52:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 82
+        },
+        {
+          "minute_utc": "2026-11-24 12:52:00",
+          "wiki": "dewiki",
+          "total_edits": 10
+        },
+        {
+          "minute_utc": "2026-11-24 12:51:00",
+          "wiki": "commonswiki",
+          "total_edits": 387
+        },
+        {
+          "minute_utc": "2026-11-24 12:51:00",
+          "wiki": "enwiki",
+          "total_edits": 103
+        },
+        {
+          "minute_utc": "2026-11-24 12:51:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 89
+        },
+        {
+          "minute_utc": "2026-11-24 12:51:00",
+          "wiki": "arwiki",
+          "total_edits": 46
+        },
+        {
+          "minute_utc": "2026-11-24 12:51:00",
+          "wiki": "dewiki",
+          "total_edits": 25
+        },
+        {
+          "minute_utc": "2026-11-24 12:50:00",
+          "wiki": "commonswiki",
+          "total_edits": 384
+        },
+        {
+          "minute_utc": "2026-11-24 12:50:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 133
+        },
+        {
+          "minute_utc": "2026-11-24 12:50:00",
+          "wiki": "enwiki",
+          "total_edits": 122
+        },
+        {
+          "minute_utc": "2026-11-24 12:50:00",
+          "wiki": "arwiki",
+          "total_edits": 64
+        },
+        {
+          "minute_utc": "2026-11-24 12:50:00",
+          "wiki": "dewiki",
+          "total_edits": 19
+        },
+        {
+          "minute_utc": "2026-11-24 12:49:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 501
+        },
+        {
+          "minute_utc": "2026-11-24 12:49:00",
+          "wiki": "commonswiki",
+          "total_edits": 414
+        },
+        {
+          "minute_utc": "2026-11-24 12:49:00",
+          "wiki": "enwiki",
+          "total_edits": 125
+        },
+        {
+          "minute_utc": "2026-11-24 12:49:00",
+          "wiki": "arwiki",
+          "total_edits": 46
+        },
+        {
+          "minute_utc": "2026-11-24 12:49:00",
+          "wiki": "dewiki",
+          "total_edits": 12
+        },
+        {
+          "minute_utc": "2026-11-24 12:48:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 463
+        },
+        {
+          "minute_utc": "2026-11-24 12:48:00",
+          "wiki": "commonswiki",
+          "total_edits": 417
+        },
+        {
+          "minute_utc": "2026-11-24 12:48:00",
+          "wiki": "enwiki",
+          "total_edits": 121
+        },
+        {
+          "minute_utc": "2026-11-24 12:48:00",
+          "wiki": "arwiki",
+          "total_edits": 79
+        },
+        {
+          "minute_utc": "2026-11-24 12:48:00",
+          "wiki": "dewiki",
+          "total_edits": 13
+        },
+        {
+          "minute_utc": "2026-11-24 12:47:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 509
+        },
+        {
+          "minute_utc": "2026-11-24 12:47:00",
+          "wiki": "commonswiki",
+          "total_edits": 445
+        },
+        {
+          "minute_utc": "2026-11-24 12:47:00",
+          "wiki": "enwiki",
+          "total_edits": 120
+        },
+        {
+          "minute_utc": "2026-11-24 12:47:00",
+          "wiki": "arwiki",
+          "total_edits": 79
+        },
+        {
+          "minute_utc": "2026-11-24 12:47:00",
+          "wiki": "dewiki",
+          "total_edits": 17
+        },
+        {
+          "minute_utc": "2026-11-24 12:46:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 477
+        },
+        {
+          "minute_utc": "2026-11-24 12:46:00",
+          "wiki": "commonswiki",
+          "total_edits": 331
+        },
+        {
+          "minute_utc": "2026-11-24 12:46:00",
+          "wiki": "enwiki",
+          "total_edits": 119
+        },
+        {
+          "minute_utc": "2026-11-24 12:46:00",
+          "wiki": "arwiki",
+          "total_edits": 87
+        },
+        {
+          "minute_utc": "2026-11-24 12:46:00",
+          "wiki": "dewiki",
+          "total_edits": 17
+        },
+        {
+          "minute_utc": "2026-11-24 12:45:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 528
+        },
+        {
+          "minute_utc": "2026-11-24 12:45:00",
+          "wiki": "commonswiki",
+          "total_edits": 397
+        },
+        {
+          "minute_utc": "2026-11-24 12:45:00",
+          "wiki": "enwiki",
+          "total_edits": 128
+        },
+        {
+          "minute_utc": "2026-11-24 12:45:00",
+          "wiki": "arwiki",
+          "total_edits": 88
+        },
+        {
+          "minute_utc": "2026-11-24 12:45:00",
+          "wiki": "dewiki",
+          "total_edits": 15
+        },
+        {
+          "minute_utc": "2026-11-24 12:44:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 536
+        },
+        {
+          "minute_utc": "2026-11-24 12:44:00",
+          "wiki": "commonswiki",
+          "total_edits": 407
+        },
+        {
+          "minute_utc": "2026-11-24 12:44:00",
+          "wiki": "enwiki",
+          "total_edits": 116
+        },
+        {
+          "minute_utc": "2026-11-24 12:44:00",
+          "wiki": "arwiki",
+          "total_edits": 75
+        },
+        {
+          "minute_utc": "2026-11-24 12:44:00",
+          "wiki": "dewiki",
+          "total_edits": 10
+        },
+        {
+          "minute_utc": "2026-11-24 12:43:00",
+          "wiki": "commonswiki",
+          "total_edits": 313
+        },
+        {
+          "minute_utc": "2026-11-24 12:43:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 178
+        },
+        {
+          "minute_utc": "2026-11-24 12:43:00",
+          "wiki": "arwiki",
+          "total_edits": 102
+        },
+        {
+          "minute_utc": "2026-11-24 12:43:00",
+          "wiki": "enwiki",
+          "total_edits": 100
+        },
+        {
+          "minute_utc": "2026-11-24 12:43:00",
+          "wiki": "dewiki",
+          "total_edits": 24
+        },
+        {
+          "minute_utc": "2026-11-24 12:42:00",
+          "wiki": "commonswiki",
+          "total_edits": 432
+        },
+        {
+          "minute_utc": "2026-11-24 12:42:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 210
+        },
+        {
+          "minute_utc": "2026-11-24 12:42:00",
+          "wiki": "enwiki",
+          "total_edits": 115
+        },
+        {
+          "minute_utc": "2026-11-24 12:42:00",
+          "wiki": "arwiki",
+          "total_edits": 105
+        },
+        {
+          "minute_utc": "2026-11-24 12:42:00",
+          "wiki": "dewiki",
+          "total_edits": 14
+        },
+        {
+          "minute_utc": "2026-11-24 12:41:00",
+          "wiki": "commonswiki",
+          "total_edits": 391
+        },
+        {
+          "minute_utc": "2026-11-24 12:41:00",
+          "wiki": "wikidatawiki",
+          "total_edits": 194
+        },
+        {
+          "minute_utc": "2026-11-24 12:41:00",
+          "wiki": "enwiki",
+          "total_edits": 83
+        },
+        {
+          "minute_utc": "2026-11-24 12:41:00",
+          "wiki": "arwiki",
+          "total_edits": 64
+        },
+        {
+          "minute_utc": "2026-11-24 12:41:00",
+          "wiki": "dewiki",
+          "total_edits": 17
+        },
+        {
+          "minute_utc": "2026-11-24 12:40:00",
+          "wiki": "enwiki",
+          "total_edits": 1
+        }
+      ],
+      "metric": {
+        "label": "per_minute_top5",
+        "seconds": 109.209,
+        "jobs": 6,
+        "stages": 11,
+        "tasks": 31,
+        "spark_job_ids": [
+          12,
+          11,
+          10,
+          9,
+          8,
+          7
+        ],
+        "spark_stage_ids": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ]
+      }
+    },
+    "bot_human_pct": {
+      "sql": "\nSELECT wiki,\n       COUNT(*) AS total_edits,\n       SUM(CASE WHEN bot = true THEN 1 ELSE 0 END) AS bot_edits,\n       SUM(CASE WHEN bot = false THEN 1 ELSE 0 END) AS human_edits,\n       ROUND(100.0 * SUM(CASE WHEN bot = true THEN 1 ELSE 0 END) / COUNT(*), 2) AS bot_pct,\n       ROUND(100.0 * SUM(CASE WHEN bot = false THEN 1 ELSE 0 END) / COUNT(*), 2) AS human_pct\nFROM events\nWHERE type = 'edit'\nGROUP BY wiki\nORDER BY total_edits DESC\n",
+      "seconds": 13.4371,
+      "rows": [
+        {
+          "wiki": "commonswiki",
+          "total_edits": 10062,
+          "bot_edits": 6783,
+          "human_edits": 3279,
+          "bot_pct": "67.41",
+          "human_pct": "32.59"
+        },
+        {
+          "wiki": "wikidatawiki",
+          "total_edits": 6827,
+          "bot_edits": 1640,
+          "human_edits": 5187,
+          "bot_pct": "24.02",
+          "human_pct": "75.98"
+        },
+        {
+          "wiki": "enwiki",
+          "total_edits": 2923,
+          "bot_edits": 444,
+          "human_edits": 2479,
+          "bot_pct": "15.19",
+          "human_pct": "84.81"
+        },
+        {
+          "wiki": "arwiki",
+          "total_edits": 2169,
+          "bot_edits": 2143,
+          "human_edits": 26,
+          "bot_pct": "98.80",
+          "human_pct": "1.20"
+        },
+        {
+          "wiki": "dewiki",
+          "total_edits": 415,
+          "bot_edits": 286,
+          "human_edits": 129,
+          "bot_pct": "68.92",
+          "human_pct": "31.08"
+        },
+        {
+          "wiki": "zhwiki",
+          "total_edits": 356,
+          "bot_edits": 200,
+          "human_edits": 156,
+          "bot_pct": "56.18",
+          "human_pct": "43.82"
+        },
+        {
+          "wiki": "frwiki",
+          "total_edits": 306,
+          "bot_edits": 207,
+          "human_edits": 99,
+          "bot_pct": "67.65",
+          "human_pct": "32.35"
+        },
+        {
+          "wiki": "ttwiki",
+          "total_edits": 275,
+          "bot_edits": 275,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "hewiki",
+          "total_edits": 272,
+          "bot_edits": 144,
+          "human_edits": 128,
+          "bot_pct": "52.94",
+          "human_pct": "47.06"
+        },
+        {
+          "wiki": "cebwiki",
+          "total_edits": 247,
+          "bot_edits": 247,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "urwiki",
+          "total_edits": 246,
+          "bot_edits": 245,
+          "human_edits": 1,
+          "bot_pct": "99.59",
+          "human_pct": "0.41"
+        },
+        {
+          "wiki": "jawiki",
+          "total_edits": 223,
+          "bot_edits": 46,
+          "human_edits": 177,
+          "bot_pct": "20.63",
+          "human_pct": "79.37"
+        },
+        {
+          "wiki": "jawiktionary",
+          "total_edits": 177,
+          "bot_edits": 161,
+          "human_edits": 16,
+          "bot_pct": "90.96",
+          "human_pct": "9.04"
+        },
+        {
+          "wiki": "ruwiktionary",
+          "total_edits": 175,
+          "bot_edits": 161,
+          "human_edits": 14,
+          "bot_pct": "92.00",
+          "human_pct": "8.00"
+        },
+        {
+          "wiki": "trwiki",
+          "total_edits": 169,
+          "bot_edits": 141,
+          "human_edits": 28,
+          "bot_pct": "83.43",
+          "human_pct": "16.57"
+        },
+        {
+          "wiki": "plwiki",
+          "total_edits": 142,
+          "bot_edits": 124,
+          "human_edits": 18,
+          "bot_pct": "87.32",
+          "human_pct": "12.68"
+        },
+        {
+          "wiki": "ruwiki",
+          "total_edits": 141,
+          "bot_edits": 15,
+          "human_edits": 126,
+          "bot_pct": "10.64",
+          "human_pct": "89.36"
+        },
+        {
+          "wiki": "eswiki",
+          "total_edits": 138,
+          "bot_edits": 27,
+          "human_edits": 111,
+          "bot_pct": "19.57",
+          "human_pct": "80.43"
+        },
+        {
+          "wiki": "idwiki",
+          "total_edits": 114,
+          "bot_edits": 14,
+          "human_edits": 100,
+          "bot_pct": "12.28",
+          "human_pct": "87.72"
+        },
+        {
+          "wiki": "enwiktionary",
+          "total_edits": 114,
+          "bot_edits": 3,
+          "human_edits": 111,
+          "bot_pct": "2.63",
+          "human_pct": "97.37"
+        },
+        {
+          "wiki": "cywiki",
+          "total_edits": 94,
+          "bot_edits": 94,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "enwikivoyage",
+          "total_edits": 93,
+          "bot_edits": 2,
+          "human_edits": 91,
+          "bot_pct": "2.15",
+          "human_pct": "97.85"
+        },
+        {
+          "wiki": "ukwiki",
+          "total_edits": 72,
+          "bot_edits": 22,
+          "human_edits": 50,
+          "bot_pct": "30.56",
+          "human_pct": "69.44"
+        },
+        {
+          "wiki": "ptwiki",
+          "total_edits": 70,
+          "bot_edits": 36,
+          "human_edits": 34,
+          "bot_pct": "51.43",
+          "human_pct": "48.57"
+        },
+        {
+          "wiki": "kowiki",
+          "total_edits": 69,
+          "bot_edits": 13,
+          "human_edits": 56,
+          "bot_pct": "18.84",
+          "human_pct": "81.16"
+        },
+        {
+          "wiki": "euwiki",
+          "total_edits": 68,
+          "bot_edits": 68,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "viwiki",
+          "total_edits": 66,
+          "bot_edits": 15,
+          "human_edits": 51,
+          "bot_pct": "22.73",
+          "human_pct": "77.27"
+        },
+        {
+          "wiki": "tewiki",
+          "total_edits": 55,
+          "bot_edits": 10,
+          "human_edits": 45,
+          "bot_pct": "18.18",
+          "human_pct": "81.82"
+        },
+        {
+          "wiki": "itwiki",
+          "total_edits": 48,
+          "bot_edits": 29,
+          "human_edits": 19,
+          "bot_pct": "60.42",
+          "human_pct": "39.58"
+        },
+        {
+          "wiki": "fawiki",
+          "total_edits": 44,
+          "bot_edits": 9,
+          "human_edits": 35,
+          "bot_pct": "20.45",
+          "human_pct": "79.55"
+        },
+        {
+          "wiki": "srwiki",
+          "total_edits": 42,
+          "bot_edits": 16,
+          "human_edits": 26,
+          "bot_pct": "38.10",
+          "human_pct": "61.90"
+        },
+        {
+          "wiki": "nowiki",
+          "total_edits": 41,
+          "bot_edits": 13,
+          "human_edits": 28,
+          "bot_pct": "31.71",
+          "human_pct": "68.29"
+        },
+        {
+          "wiki": "fiwiki",
+          "total_edits": 34,
+          "bot_edits": 12,
+          "human_edits": 22,
+          "bot_pct": "35.29",
+          "human_pct": "64.71"
+        },
+        {
+          "wiki": "svwiki",
+          "total_edits": 32,
+          "bot_edits": 3,
+          "human_edits": 29,
+          "bot_pct": "9.38",
+          "human_pct": "90.63"
+        },
+        {
+          "wiki": "enwikisource",
+          "total_edits": 31,
+          "bot_edits": 2,
+          "human_edits": 29,
+          "bot_pct": "6.45",
+          "human_pct": "93.55"
+        },
+        {
+          "wiki": "thwiki",
+          "total_edits": 30,
+          "bot_edits": 10,
+          "human_edits": 20,
+          "bot_pct": "33.33",
+          "human_pct": "66.67"
+        },
+        {
+          "wiki": "tawiki",
+          "total_edits": 29,
+          "bot_edits": 24,
+          "human_edits": 5,
+          "bot_pct": "82.76",
+          "human_pct": "17.24"
+        },
+        {
+          "wiki": "ckbwiki",
+          "total_edits": 26,
+          "bot_edits": 26,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "nlwiki",
+          "total_edits": 26,
+          "bot_edits": 15,
+          "human_edits": 11,
+          "bot_pct": "57.69",
+          "human_pct": "42.31"
+        },
+        {
+          "wiki": "bnwiki",
+          "total_edits": 25,
+          "bot_edits": 3,
+          "human_edits": 22,
+          "bot_pct": "12.00",
+          "human_pct": "88.00"
+        },
+        {
+          "wiki": "simplewiki",
+          "total_edits": 23,
+          "bot_edits": 6,
+          "human_edits": 17,
+          "bot_pct": "26.09",
+          "human_pct": "73.91"
+        },
+        {
+          "wiki": "tawikisource",
+          "total_edits": 22,
+          "bot_edits": 0,
+          "human_edits": 22,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "metawiki",
+          "total_edits": 19,
+          "bot_edits": 2,
+          "human_edits": 17,
+          "bot_pct": "10.53",
+          "human_pct": "89.47"
+        },
+        {
+          "wiki": "cawiki",
+          "total_edits": 19,
+          "bot_edits": 11,
+          "human_edits": 8,
+          "bot_pct": "57.89",
+          "human_pct": "42.11"
+        },
+        {
+          "wiki": "hywiki",
+          "total_edits": 18,
+          "bot_edits": 12,
+          "human_edits": 6,
+          "bot_pct": "66.67",
+          "human_pct": "33.33"
+        },
+        {
+          "wiki": "huwiki",
+          "total_edits": 18,
+          "bot_edits": 8,
+          "human_edits": 10,
+          "bot_pct": "44.44",
+          "human_pct": "55.56"
+        },
+        {
+          "wiki": "idwikiquote",
+          "total_edits": 16,
+          "bot_edits": 0,
+          "human_edits": 16,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "knwiki",
+          "total_edits": 15,
+          "bot_edits": 6,
+          "human_edits": 9,
+          "bot_pct": "40.00",
+          "human_pct": "60.00"
+        },
+        {
+          "wiki": "azwiki",
+          "total_edits": 14,
+          "bot_edits": 5,
+          "human_edits": 9,
+          "bot_pct": "35.71",
+          "human_pct": "64.29"
+        },
+        {
+          "wiki": "fiwiktionary",
+          "total_edits": 13,
+          "bot_edits": 1,
+          "human_edits": 12,
+          "bot_pct": "7.69",
+          "human_pct": "92.31"
+        },
+        {
+          "wiki": "rowiki",
+          "total_edits": 13,
+          "bot_edits": 6,
+          "human_edits": 7,
+          "bot_pct": "46.15",
+          "human_pct": "53.85"
+        },
+        {
+          "wiki": "uzwiki",
+          "total_edits": 12,
+          "bot_edits": 11,
+          "human_edits": 1,
+          "bot_pct": "91.67",
+          "human_pct": "8.33"
+        },
+        {
+          "wiki": "kkwiki",
+          "total_edits": 11,
+          "bot_edits": 1,
+          "human_edits": 10,
+          "bot_pct": "9.09",
+          "human_pct": "90.91"
+        },
+        {
+          "wiki": "cswiki",
+          "total_edits": 11,
+          "bot_edits": 5,
+          "human_edits": 6,
+          "bot_pct": "45.45",
+          "human_pct": "54.55"
+        },
+        {
+          "wiki": "pawiki",
+          "total_edits": 11,
+          "bot_edits": 1,
+          "human_edits": 10,
+          "bot_pct": "9.09",
+          "human_pct": "90.91"
+        },
+        {
+          "wiki": "vecwiki",
+          "total_edits": 11,
+          "bot_edits": 11,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "alswiki",
+          "total_edits": 11,
+          "bot_edits": 0,
+          "human_edits": 11,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "kaawiki",
+          "total_edits": 10,
+          "bot_edits": 10,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "lvwiki",
+          "total_edits": 10,
+          "bot_edits": 2,
+          "human_edits": 8,
+          "bot_pct": "20.00",
+          "human_pct": "80.00"
+        },
+        {
+          "wiki": "mswiki",
+          "total_edits": 10,
+          "bot_edits": 0,
+          "human_edits": 10,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "mrwiki",
+          "total_edits": 8,
+          "bot_edits": 1,
+          "human_edits": 7,
+          "bot_pct": "12.50",
+          "human_pct": "87.50"
+        },
+        {
+          "wiki": "dawiki",
+          "total_edits": 8,
+          "bot_edits": 7,
+          "human_edits": 1,
+          "bot_pct": "87.50",
+          "human_pct": "12.50"
+        },
+        {
+          "wiki": "shwiki",
+          "total_edits": 8,
+          "bot_edits": 5,
+          "human_edits": 3,
+          "bot_pct": "62.50",
+          "human_pct": "37.50"
+        },
+        {
+          "wiki": "tgwiki",
+          "total_edits": 8,
+          "bot_edits": 0,
+          "human_edits": 8,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "kawiki",
+          "total_edits": 8,
+          "bot_edits": 5,
+          "human_edits": 3,
+          "bot_pct": "62.50",
+          "human_pct": "37.50"
+        },
+        {
+          "wiki": "swwiki",
+          "total_edits": 8,
+          "bot_edits": 3,
+          "human_edits": 5,
+          "bot_pct": "37.50",
+          "human_pct": "62.50"
+        },
+        {
+          "wiki": "fawikibooks",
+          "total_edits": 8,
+          "bot_edits": 0,
+          "human_edits": 8,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "zh_yuewiki",
+          "total_edits": 7,
+          "bot_edits": 0,
+          "human_edits": 7,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "afwiki",
+          "total_edits": 7,
+          "bot_edits": 4,
+          "human_edits": 3,
+          "bot_pct": "57.14",
+          "human_pct": "42.86"
+        },
+        {
+          "wiki": "elwiki",
+          "total_edits": 7,
+          "bot_edits": 2,
+          "human_edits": 5,
+          "bot_pct": "28.57",
+          "human_pct": "71.43"
+        },
+        {
+          "wiki": "htwiki",
+          "total_edits": 7,
+          "bot_edits": 0,
+          "human_edits": 7,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "hrwiki",
+          "total_edits": 6,
+          "bot_edits": 6,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "ltwiki",
+          "total_edits": 6,
+          "bot_edits": 5,
+          "human_edits": 1,
+          "bot_pct": "83.33",
+          "human_pct": "16.67"
+        },
+        {
+          "wiki": "sqwiki",
+          "total_edits": 6,
+          "bot_edits": 6,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "idwikisource",
+          "total_edits": 6,
+          "bot_edits": 0,
+          "human_edits": 6,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "ukwikisource",
+          "total_edits": 6,
+          "bot_edits": 6,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "bswiki",
+          "total_edits": 6,
+          "bot_edits": 6,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "hawiki",
+          "total_edits": 6,
+          "bot_edits": 6,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "satwiki",
+          "total_edits": 6,
+          "bot_edits": 0,
+          "human_edits": 6,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "tewikisource",
+          "total_edits": 6,
+          "bot_edits": 0,
+          "human_edits": 6,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "zhwikisource",
+          "total_edits": 6,
+          "bot_edits": 1,
+          "human_edits": 5,
+          "bot_pct": "16.67",
+          "human_pct": "83.33"
+        },
+        {
+          "wiki": "kywiki",
+          "total_edits": 6,
+          "bot_edits": 0,
+          "human_edits": 6,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "ptwikiversity",
+          "total_edits": 6,
+          "bot_edits": 0,
+          "human_edits": 6,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "bewiki",
+          "total_edits": 6,
+          "bot_edits": 1,
+          "human_edits": 5,
+          "bot_pct": "16.67",
+          "human_pct": "83.33"
+        },
+        {
+          "wiki": "shnwiktionary",
+          "total_edits": 6,
+          "bot_edits": 0,
+          "human_edits": 6,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "zhwikivoyage",
+          "total_edits": 5,
+          "bot_edits": 0,
+          "human_edits": 5,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "hiwiki",
+          "total_edits": 5,
+          "bot_edits": 4,
+          "human_edits": 1,
+          "bot_pct": "80.00",
+          "human_pct": "20.00"
+        },
+        {
+          "wiki": "bgwiki",
+          "total_edits": 5,
+          "bot_edits": 3,
+          "human_edits": 2,
+          "bot_pct": "60.00",
+          "human_pct": "40.00"
+        },
+        {
+          "wiki": "incubatorwiki",
+          "total_edits": 4,
+          "bot_edits": 0,
+          "human_edits": 4,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "yowiki",
+          "total_edits": 4,
+          "bot_edits": 1,
+          "human_edits": 3,
+          "bot_pct": "25.00",
+          "human_pct": "75.00"
+        },
+        {
+          "wiki": "napwiki",
+          "total_edits": 4,
+          "bot_edits": 0,
+          "human_edits": 4,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "sdwiki",
+          "total_edits": 4,
+          "bot_edits": 0,
+          "human_edits": 4,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "dewiktionary",
+          "total_edits": 4,
+          "bot_edits": 0,
+          "human_edits": 4,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "enwikibooks",
+          "total_edits": 4,
+          "bot_edits": 0,
+          "human_edits": 4,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "dewikivoyage",
+          "total_edits": 4,
+          "bot_edits": 0,
+          "human_edits": 4,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "glwiki",
+          "total_edits": 3,
+          "bot_edits": 3,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "xmfwiki",
+          "total_edits": 3,
+          "bot_edits": 3,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "slwiki",
+          "total_edits": 3,
+          "bot_edits": 3,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "huwikibooks",
+          "total_edits": 3,
+          "bot_edits": 0,
+          "human_edits": 3,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "tokwiki",
+          "total_edits": 3,
+          "bot_edits": 0,
+          "human_edits": 3,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "mgwiktionary",
+          "total_edits": 3,
+          "bot_edits": 3,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "ruwikivoyage",
+          "total_edits": 3,
+          "bot_edits": 0,
+          "human_edits": 3,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "bclwiki",
+          "total_edits": 3,
+          "bot_edits": 0,
+          "human_edits": 3,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "mkwiki",
+          "total_edits": 3,
+          "bot_edits": 0,
+          "human_edits": 3,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "frwikiquote",
+          "total_edits": 3,
+          "bot_edits": 3,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "skwiki",
+          "total_edits": 2,
+          "bot_edits": 2,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "newiki",
+          "total_edits": 2,
+          "bot_edits": 2,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "enwikiquote",
+          "total_edits": 2,
+          "bot_edits": 0,
+          "human_edits": 2,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "gawiki",
+          "total_edits": 2,
+          "bot_edits": 0,
+          "human_edits": 2,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "frwiktionary",
+          "total_edits": 2,
+          "bot_edits": 0,
+          "human_edits": 2,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "eowiki",
+          "total_edits": 2,
+          "bot_edits": 1,
+          "human_edits": 1,
+          "bot_pct": "50.00",
+          "human_pct": "50.00"
+        },
+        {
+          "wiki": "jvwiki",
+          "total_edits": 2,
+          "bot_edits": 1,
+          "human_edits": 1,
+          "bot_pct": "50.00",
+          "human_pct": "50.00"
+        },
+        {
+          "wiki": "tetwiki",
+          "total_edits": 2,
+          "bot_edits": 0,
+          "human_edits": 2,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "mlwiki",
+          "total_edits": 2,
+          "bot_edits": 2,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "lbwiki",
+          "total_edits": 2,
+          "bot_edits": 2,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "mgwiki",
+          "total_edits": 2,
+          "bot_edits": 0,
+          "human_edits": 2,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "ocwiki",
+          "total_edits": 2,
+          "bot_edits": 0,
+          "human_edits": 2,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "arzwiki",
+          "total_edits": 2,
+          "bot_edits": 1,
+          "human_edits": 1,
+          "bot_pct": "50.00",
+          "human_pct": "50.00"
+        },
+        {
+          "wiki": "tcywiki",
+          "total_edits": 2,
+          "bot_edits": 0,
+          "human_edits": 2,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "ukwiktionary",
+          "total_edits": 2,
+          "bot_edits": 0,
+          "human_edits": 2,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "warwiki",
+          "total_edits": 1,
+          "bot_edits": 1,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "wuuwiki",
+          "total_edits": 1,
+          "bot_edits": 1,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "bnwikivoyage",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "sourceswiki",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "igwiki",
+          "total_edits": 1,
+          "bot_edits": 1,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "sowiki",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "labswiki",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "jbowiki",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "elwiktionary",
+          "total_edits": 1,
+          "bot_edits": 1,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "hrwiktionary",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "idwiktionary",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "enwikiversity",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "wikifunctionswiki",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "angwiki",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "zhwiktionary",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "hywikiquote",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "suwiki",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "bawiki",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "azbwiki",
+          "total_edits": 1,
+          "bot_edits": 1,
+          "human_edits": 0,
+          "bot_pct": "100.00",
+          "human_pct": "0.00"
+        },
+        {
+          "wiki": "kbdwiktionary",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "dewikibooks",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "plwiktionary",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "specieswiki",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        },
+        {
+          "wiki": "ruwikiquote",
+          "total_edits": 1,
+          "bot_edits": 0,
+          "human_edits": 1,
+          "bot_pct": "0.00",
+          "human_pct": "100.00"
+        }
+      ],
+      "metric": {
+        "label": "bot_human_pct",
+        "seconds": 13.4371,
+        "jobs": 4,
+        "stages": 8,
+        "tasks": 24,
+        "spark_job_ids": [
+          16,
+          15,
+          14,
+          13
+        ],
+        "spark_stage_ids": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ]
+      }
+    },
+    "byte_changes": {
+      "sql": "\nSELECT type,\n       COUNT(*) AS n,\n       ROUND(AVG(ABS(selisih_byte)), 2) AS mean_abs_change,\n       percentile_approx(ABS(selisih_byte), 0.5, 10000) AS median_abs_change\nFROM events\nWHERE selisih_byte IS NOT NULL\nGROUP BY type\nORDER BY n DESC\n",
+      "seconds": 104.991,
+      "rows": [
+        {
+          "type": "edit",
+          "n": 27068,
+          "mean_abs_change": 911.55,
+          "median_abs_change": 138
+        },
+        {
+          "type": "new",
+          "n": 3054,
+          "mean_abs_change": 1801.98,
+          "median_abs_change": 1713
+        }
+      ],
+      "metric": {
+        "label": "byte_changes",
+        "seconds": 104.991,
+        "jobs": 4,
+        "stages": 8,
+        "tasks": 20,
+        "spark_job_ids": [
+          20,
+          19,
+          18,
+          17
+        ],
+        "spark_stage_ids": [
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ]
+      }
+    },
+    "unique_idwiki_editors": {
+      "sql": "\nSELECT title,\n       COUNT(DISTINCT user) AS distinct_editors,\n       COUNT(*) AS total_edits\nFROM events\nWHERE wiki = 'idwiki' AND type = 'edit' AND title <> '' AND user <> ''\nGROUP BY title\nORDER BY distinct_editors DESC, total_edits DESC\nLIMIT 10\n",
+      "seconds": 2.6001,
+      "rows": [
+        {
+          "title": "D'Academy (musim 8)",
+          "distinct_editors": 2,
+          "total_edits": 2
+        },
+        {
+          "title": "Lucia Rijker",
+          "distinct_editors": 2,
+          "total_edits": 2
+        },
+        {
+          "title": "Toy Story 5",
+          "distinct_editors": 1,
+          "total_edits": 10
+        },
+        {
+          "title": "Daftar karakter Toy Story",
+          "distinct_editors": 1,
+          "total_edits": 9
+        },
+        {
+          "title": "Liga Champions Dua AFC 2026–2027",
+          "distinct_editors": 1,
+          "total_edits": 4
+        },
+        {
+          "title": "Alpha Drive One",
+          "distinct_editors": 1,
+          "total_edits": 2
+        },
+        {
+          "title": "Wonder Man (miniseri)",
+          "distinct_editors": 1,
+          "total_edits": 2
+        },
+        {
+          "title": "Pengguna:Jossisad",
+          "distinct_editors": 1,
+          "total_edits": 2
+        },
+        {
+          "title": "Pembicaraan:Unforgiven (lagu Le Sserafim)",
+          "distinct_editors": 1,
+          "total_edits": 1
+        },
+        {
+          "title": "Serangan dunia maya di Indonesia",
+          "distinct_editors": 1,
+          "total_edits": 1
+        }
+      ],
+      "metric": {
+        "label": "unique_idwiki_editors",
+        "seconds": 2.6001,
+        "jobs": 3,
+        "stages": 6,
+        "tasks": 18,
+        "spark_job_ids": [
+          23,
+          22,
+          21
+        ],
+        "spark_stage_ids": [
+          37,
+          38,
+          39,
+          40,
+          41,
+          42
+        ]
+      }
+    }
+  },
+  "rdd_sql_comparison": {
+    "checked": true,
+    "mismatches": [],
+    "consistent": true
+  },
+  "spikes": {
+    "window": "5 minutes",
+    "p99_edit_count": 4,
+    "k": 4,
+    "rows_limited_100": [
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q4006749",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 24
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q714073",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 24
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270605",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 21
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q714073",
+        "window": {
+          "start": "2026-11-24 13:00:00",
+          "end": "2026-11-24 13:05:00"
+        },
+        "jumlah_edit": 18
+      },
+      {
+        "wiki": "plwiki",
+        "title": "Dyskusja:Międzynarodowa Federacja Historyków i Statystyków Futbolu",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 17
+      },
+      {
+        "wiki": "commonswiki",
+        "title": "User:Josve05a/Packaging/Beverages/2018 June 3",
+        "window": {
+          "start": "2026-11-24 12:40:00",
+          "end": "2026-11-24 12:45:00"
+        },
+        "jumlah_edit": 16
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q718818",
+        "window": {
+          "start": "2026-11-24 12:40:00",
+          "end": "2026-11-24 12:45:00"
+        },
+        "jumlah_edit": 16
+      },
+      {
+        "wiki": "enwiki",
+        "title": "2010–11 Real Madrid Baloncesto season",
+        "window": {
+          "start": "2026-11-24 12:55:00",
+          "end": "2026-11-24 13:00:00"
+        },
+        "jumlah_edit": 14
+      },
+      {
+        "wiki": "arwiki",
+        "title": "الاعتداء على مارتن غوغينو",
+        "window": {
+          "start": "2026-11-24 13:05:00",
+          "end": "2026-11-24 13:10:00"
+        },
+        "jumlah_edit": 14
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q20426404",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 14
+      },
+      {
+        "wiki": "arwiki",
+        "title": "الاحتلال السوفيتي لبيسارابيا وبوكوفينا الشمالية",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 14
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q1634726",
+        "window": {
+          "start": "2026-11-24 13:00:00",
+          "end": "2026-11-24 13:05:00"
+        },
+        "jumlah_edit": 13
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270808",
+        "window": {
+          "start": "2026-11-24 13:05:00",
+          "end": "2026-11-24 13:10:00"
+        },
+        "jumlah_edit": 13
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270693",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270690",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270708",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270700",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142189212",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270698",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270703",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270721",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270710",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270717",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270692",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "plwiki",
+        "title": "Dyskusja:Międzynarodowa Federacja Historyków i Statystyków Futbolu",
+        "window": {
+          "start": "2026-11-24 12:50:00",
+          "end": "2026-11-24 12:55:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270695",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270705",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270713",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270720",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "arwiki",
+        "title": "الاشتباكات الإسرائيلية الفلسطينية 2021",
+        "window": {
+          "start": "2026-11-24 13:00:00",
+          "end": "2026-11-24 13:05:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "arwiki",
+        "title": "الاحتلال البريطاني لمانيلا",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270631",
+        "window": {
+          "start": "2026-11-24 12:40:00",
+          "end": "2026-11-24 12:45:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270673",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270679",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270650",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270684",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270636",
+        "window": {
+          "start": "2026-11-24 12:40:00",
+          "end": "2026-11-24 12:45:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270662",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270686",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270657",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270676",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270665",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270638",
+        "window": {
+          "start": "2026-11-24 12:40:00",
+          "end": "2026-11-24 12:45:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270643",
+        "window": {
+          "start": "2026-11-24 12:40:00",
+          "end": "2026-11-24 12:45:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270654",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270688",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270640",
+        "window": {
+          "start": "2026-11-24 12:40:00",
+          "end": "2026-11-24 12:45:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270626",
+        "window": {
+          "start": "2026-11-24 12:40:00",
+          "end": "2026-11-24 12:45:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270652",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270619",
+        "window": {
+          "start": "2026-11-24 12:40:00",
+          "end": "2026-11-24 12:45:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270641",
+        "window": {
+          "start": "2026-11-24 12:40:00",
+          "end": "2026-11-24 12:45:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270658",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270678",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270669",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270671",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270660",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 12
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270749",
+        "window": {
+          "start": "2026-11-24 13:00:00",
+          "end": "2026-11-24 13:05:00"
+        },
+        "jumlah_edit": 11
+      },
+      {
+        "wiki": "arwiki",
+        "title": "الاشتباكات الأذربيجانية الأرمنية 2016",
+        "window": {
+          "start": "2026-11-24 13:00:00",
+          "end": "2026-11-24 13:05:00"
+        },
+        "jumlah_edit": 11
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q2718162",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 11
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270715",
+        "window": {
+          "start": "2026-11-24 12:50:00",
+          "end": "2026-11-24 12:55:00"
+        },
+        "jumlah_edit": 11
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q3754107",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 11
+      },
+      {
+        "wiki": "arwiki",
+        "title": "الاحتلال الإندونيسي لتيمور الشرقية",
+        "window": {
+          "start": "2026-11-24 12:40:00",
+          "end": "2026-11-24 12:45:00"
+        },
+        "jumlah_edit": 11
+      },
+      {
+        "wiki": "arwiki",
+        "title": "الاحتلال الألماني لتشيكوسلوفاكيا",
+        "window": {
+          "start": "2026-11-24 12:40:00",
+          "end": "2026-11-24 12:45:00"
+        },
+        "jumlah_edit": 11
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270646",
+        "window": {
+          "start": "2026-11-24 12:40:00",
+          "end": "2026-11-24 12:45:00"
+        },
+        "jumlah_edit": 11
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q1634726",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 10
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270725",
+        "window": {
+          "start": "2026-11-24 12:50:00",
+          "end": "2026-11-24 12:55:00"
+        },
+        "jumlah_edit": 10
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q1744341",
+        "window": {
+          "start": "2026-11-24 13:05:00",
+          "end": "2026-11-24 13:10:00"
+        },
+        "jumlah_edit": 10
+      },
+      {
+        "wiki": "enwiki",
+        "title": "2017–18 Real Madrid Baloncesto season",
+        "window": {
+          "start": "2026-11-24 12:40:00",
+          "end": "2026-11-24 12:45:00"
+        },
+        "jumlah_edit": 10
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Lexeme:L1817826",
+        "window": {
+          "start": "2026-11-24 12:50:00",
+          "end": "2026-11-24 12:55:00"
+        },
+        "jumlah_edit": 9
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Lexeme:L1817823",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 9
+      },
+      {
+        "wiki": "arwiki",
+        "title": "الاستخبارات المركزية (فلم)",
+        "window": {
+          "start": "2026-11-24 12:50:00",
+          "end": "2026-11-24 12:55:00"
+        },
+        "jumlah_edit": 9
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Lexeme:L1817825",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 9
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270727",
+        "window": {
+          "start": "2026-11-24 12:50:00",
+          "end": "2026-11-24 12:55:00"
+        },
+        "jumlah_edit": 9
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Lexeme:L1817824",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 9
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Lexeme:L1817827",
+        "window": {
+          "start": "2026-11-24 12:50:00",
+          "end": "2026-11-24 12:55:00"
+        },
+        "jumlah_edit": 9
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270753",
+        "window": {
+          "start": "2026-11-24 13:00:00",
+          "end": "2026-11-24 13:05:00"
+        },
+        "jumlah_edit": 9
+      },
+      {
+        "wiki": "arwiki",
+        "title": "الاحتجاجات خلال النشيد الأمريكي",
+        "window": {
+          "start": "2026-11-24 12:40:00",
+          "end": "2026-11-24 12:45:00"
+        },
+        "jumlah_edit": 9
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270814",
+        "window": {
+          "start": "2026-11-24 13:00:00",
+          "end": "2026-11-24 13:05:00"
+        },
+        "jumlah_edit": 9
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270668",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 8
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270738",
+        "window": {
+          "start": "2026-11-24 12:55:00",
+          "end": "2026-11-24 13:00:00"
+        },
+        "jumlah_edit": 8
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q12810800",
+        "window": {
+          "start": "2026-11-24 13:00:00",
+          "end": "2026-11-24 13:05:00"
+        },
+        "jumlah_edit": 8
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q12810800",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 8
+      },
+      {
+        "wiki": "enwiki",
+        "title": "2010–11 Real Madrid Baloncesto season",
+        "window": {
+          "start": "2026-11-24 13:00:00",
+          "end": "2026-11-24 13:05:00"
+        },
+        "jumlah_edit": 8
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q25468954",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 8
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270741",
+        "window": {
+          "start": "2026-11-24 13:00:00",
+          "end": "2026-11-24 13:05:00"
+        },
+        "jumlah_edit": 8
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q167691",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 8
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142189290",
+        "window": {
+          "start": "2026-11-24 13:00:00",
+          "end": "2026-11-24 13:05:00"
+        },
+        "jumlah_edit": 8
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q85982419",
+        "window": {
+          "start": "2026-11-24 12:50:00",
+          "end": "2026-11-24 12:55:00"
+        },
+        "jumlah_edit": 8
+      },
+      {
+        "wiki": "arwiki",
+        "title": "الاعتداءات الإسرائيلية على الأماكن الدينية خلال الحرب الفلسطينية الإسرائيلية",
+        "window": {
+          "start": "2026-11-24 13:05:00",
+          "end": "2026-11-24 13:10:00"
+        },
+        "jumlah_edit": 8
+      },
+      {
+        "wiki": "arwiki",
+        "title": "الاضطرابات المدنية الألبانية",
+        "window": {
+          "start": "2026-11-24 13:05:00",
+          "end": "2026-11-24 13:10:00"
+        },
+        "jumlah_edit": 8
+      },
+      {
+        "wiki": "arwiki",
+        "title": "الاحتلال الفرنسي لسانتو دومينغو",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 8
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270609",
+        "window": {
+          "start": "2026-11-24 12:40:00",
+          "end": "2026-11-24 12:45:00"
+        },
+        "jumlah_edit": 8
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q142270609",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 8
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q931",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 8
+      },
+      {
+        "wiki": "commonswiki",
+        "title": "File:Butterfly feeding on Singapore daisy 07.jpg",
+        "window": {
+          "start": "2026-11-24 13:00:00",
+          "end": "2026-11-24 13:05:00"
+        },
+        "jumlah_edit": 7
+      },
+      {
+        "wiki": "enwikivoyage",
+        "title": "Kunming",
+        "window": {
+          "start": "2026-11-24 12:45:00",
+          "end": "2026-11-24 12:50:00"
+        },
+        "jumlah_edit": 7
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q1634726",
+        "window": {
+          "start": "2026-11-24 12:55:00",
+          "end": "2026-11-24 13:00:00"
+        },
+        "jumlah_edit": 7
+      },
+      {
+        "wiki": "arwiki",
+        "title": "الاستعمار الروسي للأمريكيتين",
+        "window": {
+          "start": "2026-11-24 12:55:00",
+          "end": "2026-11-24 13:00:00"
+        },
+        "jumlah_edit": 7
+      },
+      {
+        "wiki": "zhwiki",
+        "title": "张成寅",
+        "window": {
+          "start": "2026-11-24 12:55:00",
+          "end": "2026-11-24 13:00:00"
+        },
+        "jumlah_edit": 7
+      },
+      {
+        "wiki": "wikidatawiki",
+        "title": "Q1634726",
+        "window": {
+          "start": "2026-11-24 12:50:00",
+          "end": "2026-11-24 12:55:00"
+        },
+        "jumlah_edit": 7
+      }
+    ]
+  },
+  "physical_plan": {
+    "path": "results/df_query_plan.txt",
+    "contains_exchange": true,
+    "contains_hash_aggregate": true
+  },
+  "shuffle_partition_comparison": {
+    "baseline_partitions": 12,
+    "optimized_partitions": 6,
+    "baseline": {
+      "samples_seconds": [
+        2.1626,
+        3.5525,
+        101.0857
+      ],
+      "median_seconds": 3.5525,
+      "repeats": 3
+    },
+    "optimized": {
+      "samples_seconds": [
+        0.8891,
+        0.7344,
+        0.7215
+      ],
+      "median_seconds": 0.7344,
+      "repeats": 3
+    }
+  },
+  "action_metrics": [
+    {
+      "label": "per_minute_top5",
+      "seconds": 109.209,
+      "jobs": 6,
+      "stages": 11,
+      "tasks": 31,
+      "spark_job_ids": [
+        12,
+        11,
+        10,
+        9,
+        8,
+        7
+      ],
+      "spark_stage_ids": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "label": "bot_human_pct",
+      "seconds": 13.4371,
+      "jobs": 4,
+      "stages": 8,
+      "tasks": 24,
+      "spark_job_ids": [
+        16,
+        15,
+        14,
+        13
+      ],
+      "spark_stage_ids": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "label": "byte_changes",
+      "seconds": 104.991,
+      "jobs": 4,
+      "stages": 8,
+      "tasks": 20,
+      "spark_job_ids": [
+        20,
+        19,
+        18,
+        17
+      ],
+      "spark_stage_ids": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "label": "unique_idwiki_editors",
+      "seconds": 2.6001,
+      "jobs": 3,
+      "stages": 6,
+      "tasks": 18,
+      "spark_job_ids": [
+        23,
+        22,
+        21
+      ],
+      "spark_stage_ids": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "label": "optimization_baseline_run1",
+      "seconds": 2.1626,
+      "jobs": 2,
+      "stages": 3,
+      "tasks": 11,
+      "spark_job_ids": [
+        30,
+        29
+      ],
+      "spark_stage_ids": [
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "label": "optimization_baseline_run2",
+      "seconds": 3.5525,
+      "jobs": 2,
+      "stages": 3,
+      "tasks": 11,
+      "spark_job_ids": [
+        32,
+        31
+      ],
+      "spark_stage_ids": [
+        55,
+        56,
+        57
+      ]
+    },
+    {
+      "label": "optimization_baseline_run3",
+      "seconds": 101.0857,
+      "jobs": 2,
+      "stages": 3,
+      "tasks": 7,
+      "spark_job_ids": [
+        34,
+        33
+      ],
+      "spark_stage_ids": [
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "label": "optimization_optimized_run1",
+      "seconds": 0.8891,
+      "jobs": 2,
+      "stages": 3,
+      "tasks": 11,
+      "spark_job_ids": [
+        36,
+        35
+      ],
+      "spark_stage_ids": [
+        61,
+        62,
+        63
+      ]
+    },
+    {
+      "label": "optimization_optimized_run2",
+      "seconds": 0.7344,
+      "jobs": 2,
+      "stages": 3,
+      "tasks": 11,
+      "spark_job_ids": [
+        38,
+        37
+      ],
+      "spark_stage_ids": [
+        64,
+        65,
+        66
+      ]
+    },
+    {
+      "label": "optimization_optimized_run3",
+      "seconds": 0.7215,
+      "jobs": 2,
+      "stages": 3,
+      "tasks": 11,
+      "spark_job_ids": [
+        40,
+        39
+      ],
+      "spark_stage_ids": [
+        67,
+        68,
+        69
+      ]
+    }
+  ],
+  "action_stage_ids": {
+    "per_minute_top5": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "bot_human_pct": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "byte_changes": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "unique_idwiki_editors": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "optimization_baseline_run1": [
+      52,
+      53,
+      54
+    ],
+    "optimization_baseline_run2": [
+      55,
+      56,
+      57
+    ],
+    "optimization_baseline_run3": [
+      58,
+      59,
+      60
+    ],
+    "optimization_optimized_run1": [
+      61,
+      62,
+      63
+    ],
+    "optimization_optimized_run2": [
+      64,
+      65,
+      66
+    ],
+    "optimization_optimized_run3": [
+      67,
+      68,
+      69
+    ]
+  },
+  "event_log_files": [
+    "D:\\Kuliah\\Semester 5\\BDPAL\\UTS\\Source Code\\wiki_uts_solution\\results\\spark-events\\sql\\eventlog_v2_app-20261124140516-0001\\events_1_app-20261124140516-0001"
+  ],
+  "shuffle_metrics": {
+    "per_minute_top5": {
+      "status": "available",
+      "stages": {
+        "10": {
+          "stage_attempt_id": 0,
+          "tasks": 5,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 18918,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 468
+        },
+        "11": {
+          "stage_attempt_id": 1,
+          "tasks": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 3914,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 97
+        },
+        "12": {
+          "stage_attempt_id": 1,
+          "tasks": 1,
+          "shuffle_read_bytes": 18918,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 468,
+          "shuffle_write_records": 0
+        },
+        "13": {
+          "stage_attempt_id": 0,
+          "tasks": 5,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 16026,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 287
+        },
+        "15": {
+          "stage_attempt_id": 0,
+          "tasks": 1,
+          "shuffle_read_bytes": 16026,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 287,
+          "shuffle_write_records": 0
+        },
+        "17": {
+          "stage_attempt_id": 0,
+          "tasks": 1,
+          "shuffle_read_bytes": 16026,
+          "shuffle_write_bytes": 5647,
+          "shuffle_read_records": 287,
+          "shuffle_write_records": 136
+        },
+        "20": {
+          "stage_attempt_id": 0,
+          "tasks": 1,
+          "shuffle_read_bytes": 5647,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 136,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 56617,
+      "shuffle_write_bytes": 44505,
+      "shuffle_read_records": 1178,
+      "shuffle_write_records": 988
+    },
+    "bot_human_pct": {
+      "status": "available",
+      "stages": {
+        "21": {
+          "stage_attempt_id": 0,
+          "tasks": 5,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 21759,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 468
+        },
+        "23": {
+          "stage_attempt_id": 0,
+          "tasks": 1,
+          "shuffle_read_bytes": 21759,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 468,
+          "shuffle_write_records": 0
+        },
+        "25": {
+          "stage_attempt_id": 0,
+          "tasks": 1,
+          "shuffle_read_bytes": 21759,
+          "shuffle_write_bytes": 6739,
+          "shuffle_read_records": 468,
+          "shuffle_write_records": 144
+        },
+        "28": {
+          "stage_attempt_id": 0,
+          "tasks": 1,
+          "shuffle_read_bytes": 6739,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 144,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 50257,
+      "shuffle_write_bytes": 28498,
+      "shuffle_read_records": 1080,
+      "shuffle_write_records": 612
+    },
+    "byte_changes": {
+      "status": "available",
+      "stages": {
+        "29": {
+          "stage_attempt_id": 0,
+          "tasks": 5,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 55113,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 10
+        },
+        "31": {
+          "stage_attempt_id": 0,
+          "tasks": 1,
+          "shuffle_read_bytes": 55113,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 10,
+          "shuffle_write_records": 0
+        },
+        "32": {
+          "stage_attempt_id": 1,
+          "tasks": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 11447,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 2
+        },
+        "33": {
+          "stage_attempt_id": 1,
+          "tasks": 1,
+          "shuffle_read_bytes": 55113,
+          "shuffle_write_bytes": 169,
+          "shuffle_read_records": 10,
+          "shuffle_write_records": 2
+        },
+        "36": {
+          "stage_attempt_id": 0,
+          "tasks": 1,
+          "shuffle_read_bytes": 169,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 2,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 110395,
+      "shuffle_write_bytes": 66729,
+      "shuffle_read_records": 22,
+      "shuffle_write_records": 14
+    },
+    "unique_idwiki_editors": {
+      "status": "available",
+      "stages": {
+        "37": {
+          "stage_attempt_id": 0,
+          "tasks": 5,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 9335,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 98
+        },
+        "39": {
+          "stage_attempt_id": 0,
+          "tasks": 1,
+          "shuffle_read_bytes": 9335,
+          "shuffle_write_bytes": 4925,
+          "shuffle_read_records": 98,
+          "shuffle_write_records": 89
+        },
+        "42": {
+          "stage_attempt_id": 0,
+          "tasks": 1,
+          "shuffle_read_bytes": 4925,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 89,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 14260,
+      "shuffle_write_bytes": 14260,
+      "shuffle_read_records": 187,
+      "shuffle_write_records": 187
+    },
+    "optimization_baseline_run1": {
+      "status": "available",
+      "stages": {
+        "52": {
+          "stage_attempt_id": 0,
+          "tasks": 5,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 30249,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 1067
+        },
+        "54": {
+          "stage_attempt_id": 0,
+          "tasks": 1,
+          "shuffle_read_bytes": 30249,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 1067,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 30249,
+      "shuffle_write_bytes": 30249,
+      "shuffle_read_records": 1067,
+      "shuffle_write_records": 1067
+    },
+    "optimization_baseline_run2": {
+      "status": "available",
+      "stages": {
+        "55": {
+          "stage_attempt_id": 0,
+          "tasks": 5,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 30249,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 1067
+        },
+        "57": {
+          "stage_attempt_id": 0,
+          "tasks": 1,
+          "shuffle_read_bytes": 30249,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 1067,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 30249,
+      "shuffle_write_bytes": 30249,
+      "shuffle_read_records": 1067,
+      "shuffle_write_records": 1067
+    },
+    "optimization_baseline_run3": {
+      "status": "available",
+      "stages": {
+        "58": {
+          "stage_attempt_id": 0,
+          "tasks": 5,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 30249,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 1067
+        },
+        "59": {
+          "stage_attempt_id": 1,
+          "tasks": 1,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 6179,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 219
+        },
+        "60": {
+          "stage_attempt_id": 1,
+          "tasks": 1,
+          "shuffle_read_bytes": 30249,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 1067,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 30249,
+      "shuffle_write_bytes": 36428,
+      "shuffle_read_records": 1067,
+      "shuffle_write_records": 1286
+    },
+    "optimization_optimized_run1": {
+      "status": "available",
+      "stages": {
+        "61": {
+          "stage_attempt_id": 0,
+          "tasks": 5,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 26216,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 1067
+        },
+        "63": {
+          "stage_attempt_id": 0,
+          "tasks": 1,
+          "shuffle_read_bytes": 26216,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 1067,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 26216,
+      "shuffle_write_bytes": 26216,
+      "shuffle_read_records": 1067,
+      "shuffle_write_records": 1067
+    },
+    "optimization_optimized_run2": {
+      "status": "available",
+      "stages": {
+        "64": {
+          "stage_attempt_id": 0,
+          "tasks": 5,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 26216,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 1067
+        },
+        "66": {
+          "stage_attempt_id": 0,
+          "tasks": 1,
+          "shuffle_read_bytes": 26216,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 1067,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 26216,
+      "shuffle_write_bytes": 26216,
+      "shuffle_read_records": 1067,
+      "shuffle_write_records": 1067
+    },
+    "optimization_optimized_run3": {
+      "status": "available",
+      "stages": {
+        "67": {
+          "stage_attempt_id": 0,
+          "tasks": 5,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 26216,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 1067
+        },
+        "69": {
+          "stage_attempt_id": 0,
+          "tasks": 1,
+          "shuffle_read_bytes": 26216,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 1067,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 26216,
+      "shuffle_write_bytes": 26216,
+      "shuffle_read_records": 1067,
+      "shuffle_write_records": 1067
+    }
+  }
+}

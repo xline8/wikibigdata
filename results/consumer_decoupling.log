@@ -1,0 +1,81 @@
+
+[SOAL 1C] Consumer Kafka dengan sink SQLite
+Run ID: f5b527e2c2a9
+Consumer group: wiki-monitor-decoupling
+Topic: wiki_recentchange_raw
+Database: results\decoupling.sqlite
+Aturan commit: SQLite commit selesai sebelum Kafka offset commit
+Cara menghentikan: Ctrl+C; biarkan producer tetap berjalan sekitar 120 detik
+run=f5b527e2c2a9 events_seen=500 unique_inserted=500 duplicates=0 total_unique=500
+run=f5b527e2c2a9 events_seen=1000 unique_inserted=1000 duplicates=0 total_unique=1000
+run=f5b527e2c2a9 events_seen=1500 unique_inserted=1500 duplicates=0 total_unique=1500
+run=f5b527e2c2a9 events_seen=2000 unique_inserted=2000 duplicates=0 total_unique=2000
+run=f5b527e2c2a9 events_seen=2500 unique_inserted=2500 duplicates=0 total_unique=2500
+run=f5b527e2c2a9 events_seen=3000 unique_inserted=3000 duplicates=0 total_unique=3000
+run=f5b527e2c2a9 events_seen=3500 unique_inserted=3500 duplicates=0 total_unique=3500
+run=f5b527e2c2a9 events_seen=4000 unique_inserted=4000 duplicates=0 total_unique=4000
+run=f5b527e2c2a9 events_seen=4500 unique_inserted=4500 duplicates=0 total_unique=4500
+run=f5b527e2c2a9 events_seen=5000 unique_inserted=5000 duplicates=0 total_unique=5000
+run=f5b527e2c2a9 events_seen=5500 unique_inserted=5500 duplicates=0 total_unique=5500
+run=f5b527e2c2a9 events_seen=6000 unique_inserted=6000 duplicates=0 total_unique=6000
+run=f5b527e2c2a9 events_seen=6500 unique_inserted=6500 duplicates=0 total_unique=6500
+run=f5b527e2c2a9 events_seen=7000 unique_inserted=7000 duplicates=0 total_unique=7000
+run=f5b527e2c2a9 events_seen=7500 unique_inserted=7500 duplicates=0 total_unique=7500
+run=f5b527e2c2a9 events_seen=8000 unique_inserted=8000 duplicates=0 total_unique=8000
+run=f5b527e2c2a9 events_seen=8500 unique_inserted=8500 duplicates=0 total_unique=8500
+run=f5b527e2c2a9 events_seen=9000 unique_inserted=9000 duplicates=0 total_unique=9000
+run=f5b527e2c2a9 events_seen=9500 unique_inserted=9500 duplicates=0 total_unique=9500
+run=f5b527e2c2a9 events_seen=10000 unique_inserted=10000 duplicates=0 total_unique=10000
+run=f5b527e2c2a9 events_seen=10500 unique_inserted=10500 duplicates=0 total_unique=10500
+run=f5b527e2c2a9 events_seen=11000 unique_inserted=11000 duplicates=0 total_unique=11000
+run=f5b527e2c2a9 events_seen=11500 unique_inserted=11500 duplicates=0 total_unique=11500
+run=f5b527e2c2a9 events_seen=12000 unique_inserted=12000 duplicates=0 total_unique=12000
+run=f5b527e2c2a9 events_seen=12500 unique_inserted=12500 duplicates=0 total_unique=12500
+run=f5b527e2c2a9 events_seen=13000 unique_inserted=13000 duplicates=0 total_unique=13000
+run=f5b527e2c2a9 events_seen=13500 unique_inserted=13500 duplicates=0 total_unique=13500
+run=f5b527e2c2a9 events_seen=14000 unique_inserted=14000 duplicates=0 total_unique=14000
+run=f5b527e2c2a9 events_seen=14500 unique_inserted=14500 duplicates=0 total_unique=14500
+run=f5b527e2c2a9 events_seen=15000 unique_inserted=15000 duplicates=0 total_unique=15000
+run=f5b527e2c2a9 events_seen=15500 unique_inserted=15500 duplicates=0 total_unique=15500
+run=f5b527e2c2a9 events_seen=16000 unique_inserted=16000 duplicates=0 total_unique=16000
+run=f5b527e2c2a9 events_seen=16500 unique_inserted=16500 duplicates=0 total_unique=16500
+run=f5b527e2c2a9 events_seen=17000 unique_inserted=17000 duplicates=0 total_unique=17000
+run=f5b527e2c2a9 events_seen=17500 unique_inserted=17500 duplicates=0 total_unique=17500
+run=f5b527e2c2a9 events_seen=18000 unique_inserted=18000 duplicates=0 total_unique=18000
+run=f5b527e2c2a9 events_seen=18500 unique_inserted=18500 duplicates=0 total_unique=18500
+run=f5b527e2c2a9 events_seen=19000 unique_inserted=19000 duplicates=0 total_unique=19000
+run=f5b527e2c2a9 events_seen=19500 unique_inserted=19500 duplicates=0 total_unique=19500
+run=f5b527e2c2a9 events_seen=20000 unique_inserted=20000 duplicates=0 total_unique=20000
+run=f5b527e2c2a9 events_seen=20500 unique_inserted=20500 duplicates=0 total_unique=20500
+run=f5b527e2c2a9 events_seen=21000 unique_inserted=21000 duplicates=0 total_unique=21000
+run=f5b527e2c2a9 events_seen=21500 unique_inserted=21500 duplicates=0 total_unique=21500
+run=f5b527e2c2a9 events_seen=22000 unique_inserted=22000 duplicates=0 total_unique=22000
+run=f5b527e2c2a9 events_seen=22500 unique_inserted=22500 duplicates=0 total_unique=22500
+run=f5b527e2c2a9 events_seen=23000 unique_inserted=23000 duplicates=0 total_unique=23000
+run=f5b527e2c2a9 events_seen=23500 unique_inserted=23500 duplicates=0 total_unique=23500
+run=f5b527e2c2a9 events_seen=24000 unique_inserted=24000 duplicates=0 total_unique=24000
+run=f5b527e2c2a9 events_seen=24500 unique_inserted=24500 duplicates=0 total_unique=24500
+run=f5b527e2c2a9 events_seen=25000 unique_inserted=25000 duplicates=0 total_unique=25000
+run=f5b527e2c2a9 events_seen=25500 unique_inserted=25500 duplicates=0 total_unique=25500
+run=f5b527e2c2a9 events_seen=26000 unique_inserted=26000 duplicates=0 total_unique=26000
+run=f5b527e2c2a9 events_seen=26500 unique_inserted=26500 duplicates=0 total_unique=26500
+run=f5b527e2c2a9 events_seen=27000 unique_inserted=27000 duplicates=0 total_unique=27000
+run=f5b527e2c2a9 events_seen=27500 unique_inserted=27500 duplicates=0 total_unique=27500
+run=f5b527e2c2a9 events_seen=28000 unique_inserted=28000 duplicates=0 total_unique=28000
+run=f5b527e2c2a9 events_seen=28500 unique_inserted=28500 duplicates=0 total_unique=28500
+run=f5b527e2c2a9 events_seen=29000 unique_inserted=29000 duplicates=0 total_unique=29000
+run=f5b527e2c2a9 events_seen=29500 unique_inserted=29500 duplicates=0 total_unique=29500
+run=f5b527e2c2a9 events_seen=30000 unique_inserted=30000 duplicates=0 total_unique=30000
+run=f5b527e2c2a9 events_seen=30500 unique_inserted=30500 duplicates=0 total_unique=30500
+run=f5b527e2c2a9 events_seen=31000 unique_inserted=31000 duplicates=0 total_unique=31000
+run=f5b527e2c2a9 events_seen=31500 unique_inserted=31500 duplicates=0 total_unique=31500
+run=f5b527e2c2a9 events_seen=32000 unique_inserted=32000 duplicates=0 total_unique=32000
+run=f5b527e2c2a9 events_seen=32500 unique_inserted=32500 duplicates=0 total_unique=32500
+run=f5b527e2c2a9 events_seen=33000 unique_inserted=33000 duplicates=0 total_unique=33000
+run=f5b527e2c2a9 events_seen=33500 unique_inserted=33500 duplicates=0 total_unique=33500
+run=f5b527e2c2a9 events_seen=33566 unique_inserted=33566 duplicates=0 total_unique=33566
+run=f5b527e2c2a9 events_seen=33659 unique_inserted=33659 duplicates=0 total_unique=33659
+run=f5b527e2c2a9 events_seen=33731 unique_inserted=33731 duplicates=0 total_unique=33731
+run=f5b527e2c2a9 events_seen=33782 unique_inserted=33782 duplicates=0 total_unique=33782
+run=f5b527e2c2a9 events_seen=33840 unique_inserted=33840 duplicates=0 total_unique=33840
+^C

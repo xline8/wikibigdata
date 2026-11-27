@@ -1,0 +1,21 @@
+{
+  "question": "Soal 4c",
+  "before_captured_at_utc": "2026-11-24T07:57:32.396734+00:00",
+  "after_captured_at_utc": "2026-11-24T08:03:52.689134+00:00",
+  "elapsed_between_audits_s": 380.29,
+  "same_checkpoint": true,
+  "before_latest_batch_id": 1,
+  "after_latest_batch_id": 2,
+  "before_sqlite_window_rows": 3430,
+  "after_sqlite_window_rows": 3456,
+  "new_sqlite_window_rows": 26,
+  "before_total_edits": 56931,
+  "after_total_edits": 57199,
+  "duplicate_window_keys_after": 0,
+  "interpretation": {
+    "checkpoint_reused": true,
+    "batch_id_advanced": true,
+    "source_offsets_advanced": true,
+    "sink_has_no_duplicate_window_keys": true
+  }
+}

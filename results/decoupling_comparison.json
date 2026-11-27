@@ -1,0 +1,61 @@
+{
+  "question": "Soal 1c",
+  "before_captured_at_utc": "2026-11-24T05:58:21.587016+00:00",
+  "after_captured_at_utc": "2026-11-24T06:08:25.321253+00:00",
+  "elapsed_between_audits_s": 603.73,
+  "before_backlog": 21,
+  "after_backlog": 0,
+  "after_missing_offsets": 0,
+  "before_unique_events": 33731,
+  "after_unique_events": 54432,
+  "after_duplicate_source_keys": 0,
+  "partitions": {
+    "0": {
+      "before_committed_next_offset": 5649,
+      "after_committed_next_offset": 9082,
+      "before_backlog": 3,
+      "after_backlog": 0,
+      "after_missing_offsets": 0
+    },
+    "1": {
+      "before_committed_next_offset": 5685,
+      "after_committed_next_offset": 9114,
+      "before_backlog": 2,
+      "after_backlog": 0,
+      "after_missing_offsets": 0
+    },
+    "2": {
+      "before_committed_next_offset": 5626,
+      "after_committed_next_offset": 9138,
+      "before_backlog": 4,
+      "after_backlog": 0,
+      "after_missing_offsets": 0
+    },
+    "3": {
+      "before_committed_next_offset": 5654,
+      "after_committed_next_offset": 9054,
+      "before_backlog": 2,
+      "after_backlog": 0,
+      "after_missing_offsets": 0
+    },
+    "4": {
+      "before_committed_next_offset": 5592,
+      "after_committed_next_offset": 9018,
+      "before_backlog": 6,
+      "after_backlog": 0,
+      "after_missing_offsets": 0
+    },
+    "5": {
+      "before_committed_next_offset": 5525,
+      "after_committed_next_offset": 9026,
+      "before_backlog": 4,
+      "after_backlog": 0,
+      "after_missing_offsets": 0
+    }
+  },
+  "interpretation": {
+    "consumer_caught_up": true,
+    "no_missing_persisted_offsets": true,
+    "sink_is_idempotent_for_repeated_wiki_id": true
+  }
+}

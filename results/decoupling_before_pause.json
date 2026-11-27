@@ -1,0 +1,77 @@
+{
+  "question": "Soal 1c",
+  "phase": "before_pause",
+  "captured_at_utc": "2026-11-24T05:58:21.587016+00:00",
+  "topic": "wiki_recentchange_raw",
+  "broker": "10.26.250.214:9092",
+  "group": "wiki-monitor-decoupling",
+  "database": "results\\decoupling.sqlite",
+  "partitions": {
+    "0": {
+      "earliest": 0,
+      "committed_next_offset": 5649,
+      "end_next_offset": 5652,
+      "persisted_offsets": 5649,
+      "missing_offsets": 0,
+      "backlog": 3
+    },
+    "1": {
+      "earliest": 0,
+      "committed_next_offset": 5685,
+      "end_next_offset": 5687,
+      "persisted_offsets": 5685,
+      "missing_offsets": 0,
+      "backlog": 2
+    },
+    "2": {
+      "earliest": 0,
+      "committed_next_offset": 5626,
+      "end_next_offset": 5630,
+      "persisted_offsets": 5626,
+      "missing_offsets": 0,
+      "backlog": 4
+    },
+    "3": {
+      "earliest": 0,
+      "committed_next_offset": 5654,
+      "end_next_offset": 5656,
+      "persisted_offsets": 5654,
+      "missing_offsets": 0,
+      "backlog": 2
+    },
+    "4": {
+      "earliest": 0,
+      "committed_next_offset": 5592,
+      "end_next_offset": 5598,
+      "persisted_offsets": 5592,
+      "missing_offsets": 0,
+      "backlog": 6
+    },
+    "5": {
+      "earliest": 0,
+      "committed_next_offset": 5525,
+      "end_next_offset": 5529,
+      "persisted_offsets": 5525,
+      "missing_offsets": 0,
+      "backlog": 4
+    }
+  },
+  "missing_offsets_before_committed_frontier": 0,
+  "backlog_not_yet_consumed": 21,
+  "processed_offsets": 33731,
+  "unique_events": 33731,
+  "duplicate_source_keys": 0,
+  "consumer_runs": [
+    {
+      "run_id": "f5b527e2c2a9",
+      "group_id": "wiki-monitor-decoupling",
+      "started_at": "2026-11-24T05:58:00.132828+00:00",
+      "stopped_at": null,
+      "status": "running",
+      "events_seen": 0,
+      "unique_inserted": 0,
+      "duplicates": 0,
+      "error": null
+    }
+  ]
+}

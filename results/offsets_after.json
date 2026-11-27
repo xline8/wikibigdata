@@ -1,0 +1,38 @@
+{
+  "timestamp_utc": "2026-11-24T05:57:27.519719+00:00",
+  "topic": "wiki_recentchange_raw",
+  "broker": "10.26.250.214:9092",
+  "partitions": {
+    "0": {
+      "earliest": 0,
+      "next_offset": 3532,
+      "available_messages": 3532
+    },
+    "1": {
+      "earliest": 0,
+      "next_offset": 3559,
+      "available_messages": 3559
+    },
+    "2": {
+      "earliest": 0,
+      "next_offset": 3540,
+      "available_messages": 3540
+    },
+    "3": {
+      "earliest": 0,
+      "next_offset": 3575,
+      "available_messages": 3575
+    },
+    "4": {
+      "earliest": 0,
+      "next_offset": 3433,
+      "available_messages": 3433
+    },
+    "5": {
+      "earliest": 0,
+      "next_offset": 3394,
+      "available_messages": 3394
+    }
+  },
+  "total_available": 21033
+}

@@ -1,0 +1,6 @@
+{"id":"1","type":"edit","wiki":"idwiki","title":"Halaman Satu","user":"user-a","bot":false,"timestamp":1700000000,"length":{"old":10,"new":14},"comment":"perbaiki typo"}
+{"id":"2","type":"edit","wiki":"idwiki","title":"Halaman Satu","user":"user-b","bot":false,"timestamp":1700000060,"length":{"old":14,"new":20},"comment":"tambah data"}
+{"id":"3","type":"edit","wiki":"idwiki","title":"Halaman Dua","user":"bot-a","bot":true,"timestamp":1700000120,"length":{"old":20,"new":18},"comment":"bot update"}
+{"id":"4","type":"edit","wiki":"enwiki","title":"Page One","user":"user-c","bot":false,"timestamp":1700000180,"length":{"old":5,"new":9},"comment":"fix spelling"}
+not-json
+{"id":"5","type":"edit","wiki":"idwiki","title":"Halaman Dua","user":"user-a","bot":false,"timestamp":1700000240,"length":{"old":18,"new":25},"comment":"perbaiki referensi"}

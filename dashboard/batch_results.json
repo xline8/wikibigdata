@@ -1,0 +1,948 @@
+{
+  "top_pages_idwiki": [
+    {
+      "title": "Toy Story 5",
+      "edits": 10
+    },
+    {
+      "title": "Daftar karakter Toy Story",
+      "edits": 9
+    },
+    {
+      "title": "Liga Champions Dua AFC 2026–2027",
+      "edits": 4
+    },
+    {
+      "title": "Alpha Drive One",
+      "edits": 2
+    },
+    {
+      "title": "D'Academy (musim 8)",
+      "edits": 2
+    },
+    {
+      "title": "Lucia Rijker",
+      "edits": 2
+    },
+    {
+      "title": "Pengguna:Jossisad",
+      "edits": 2
+    },
+    {
+      "title": "Wonder Man (miniseri)",
+      "edits": 2
+    },
+    {
+      "title": "Air liur",
+      "edits": 1
+    },
+    {
+      "title": "Chevrolet Tahoe",
+      "edits": 1
+    }
+  ],
+  "spikes_top100": [
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q4006749",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 24
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q714073",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 24
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270605",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 21
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q714073",
+      "window": {
+        "start": "2026-11-24 13:00:00",
+        "end": "2026-11-24 13:05:00"
+      },
+      "jumlah_edit": 18
+    },
+    {
+      "wiki": "plwiki",
+      "title": "Dyskusja:Międzynarodowa Federacja Historyków i Statystyków Futbolu",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 17
+    },
+    {
+      "wiki": "commonswiki",
+      "title": "User:Josve05a/Packaging/Beverages/2018 June 3",
+      "window": {
+        "start": "2026-11-24 12:40:00",
+        "end": "2026-11-24 12:45:00"
+      },
+      "jumlah_edit": 16
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q718818",
+      "window": {
+        "start": "2026-11-24 12:40:00",
+        "end": "2026-11-24 12:45:00"
+      },
+      "jumlah_edit": 16
+    },
+    {
+      "wiki": "enwiki",
+      "title": "2010–11 Real Madrid Baloncesto season",
+      "window": {
+        "start": "2026-11-24 12:55:00",
+        "end": "2026-11-24 13:00:00"
+      },
+      "jumlah_edit": 14
+    },
+    {
+      "wiki": "arwiki",
+      "title": "الاعتداء على مارتن غوغينو",
+      "window": {
+        "start": "2026-11-24 13:05:00",
+        "end": "2026-11-24 13:10:00"
+      },
+      "jumlah_edit": 14
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q20426404",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 14
+    },
+    {
+      "wiki": "arwiki",
+      "title": "الاحتلال السوفيتي لبيسارابيا وبوكوفينا الشمالية",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 14
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q1634726",
+      "window": {
+        "start": "2026-11-24 13:00:00",
+        "end": "2026-11-24 13:05:00"
+      },
+      "jumlah_edit": 13
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270808",
+      "window": {
+        "start": "2026-11-24 13:05:00",
+        "end": "2026-11-24 13:10:00"
+      },
+      "jumlah_edit": 13
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270693",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270690",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270708",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270700",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142189212",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270698",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270703",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270721",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270710",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270717",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270692",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "plwiki",
+      "title": "Dyskusja:Międzynarodowa Federacja Historyków i Statystyków Futbolu",
+      "window": {
+        "start": "2026-11-24 12:50:00",
+        "end": "2026-11-24 12:55:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270695",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270705",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270713",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270720",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "arwiki",
+      "title": "الاشتباكات الإسرائيلية الفلسطينية 2021",
+      "window": {
+        "start": "2026-11-24 13:00:00",
+        "end": "2026-11-24 13:05:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "arwiki",
+      "title": "الاحتلال البريطاني لمانيلا",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270631",
+      "window": {
+        "start": "2026-11-24 12:40:00",
+        "end": "2026-11-24 12:45:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270673",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270679",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270650",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270684",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270636",
+      "window": {
+        "start": "2026-11-24 12:40:00",
+        "end": "2026-11-24 12:45:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270662",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270686",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270657",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270676",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270665",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270638",
+      "window": {
+        "start": "2026-11-24 12:40:00",
+        "end": "2026-11-24 12:45:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270643",
+      "window": {
+        "start": "2026-11-24 12:40:00",
+        "end": "2026-11-24 12:45:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270654",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270688",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270640",
+      "window": {
+        "start": "2026-11-24 12:40:00",
+        "end": "2026-11-24 12:45:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270626",
+      "window": {
+        "start": "2026-11-24 12:40:00",
+        "end": "2026-11-24 12:45:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270652",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270619",
+      "window": {
+        "start": "2026-11-24 12:40:00",
+        "end": "2026-11-24 12:45:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270641",
+      "window": {
+        "start": "2026-11-24 12:40:00",
+        "end": "2026-11-24 12:45:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270658",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270678",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270669",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270671",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270660",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 12
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270749",
+      "window": {
+        "start": "2026-11-24 13:00:00",
+        "end": "2026-11-24 13:05:00"
+      },
+      "jumlah_edit": 11
+    },
+    {
+      "wiki": "arwiki",
+      "title": "الاشتباكات الأذربيجانية الأرمنية 2016",
+      "window": {
+        "start": "2026-11-24 13:00:00",
+        "end": "2026-11-24 13:05:00"
+      },
+      "jumlah_edit": 11
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q2718162",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 11
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270715",
+      "window": {
+        "start": "2026-11-24 12:50:00",
+        "end": "2026-11-24 12:55:00"
+      },
+      "jumlah_edit": 11
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q3754107",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 11
+    },
+    {
+      "wiki": "arwiki",
+      "title": "الاحتلال الإندونيسي لتيمور الشرقية",
+      "window": {
+        "start": "2026-11-24 12:40:00",
+        "end": "2026-11-24 12:45:00"
+      },
+      "jumlah_edit": 11
+    },
+    {
+      "wiki": "arwiki",
+      "title": "الاحتلال الألماني لتشيكوسلوفاكيا",
+      "window": {
+        "start": "2026-11-24 12:40:00",
+        "end": "2026-11-24 12:45:00"
+      },
+      "jumlah_edit": 11
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270646",
+      "window": {
+        "start": "2026-11-24 12:40:00",
+        "end": "2026-11-24 12:45:00"
+      },
+      "jumlah_edit": 11
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q1634726",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 10
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270725",
+      "window": {
+        "start": "2026-11-24 12:50:00",
+        "end": "2026-11-24 12:55:00"
+      },
+      "jumlah_edit": 10
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q1744341",
+      "window": {
+        "start": "2026-11-24 13:05:00",
+        "end": "2026-11-24 13:10:00"
+      },
+      "jumlah_edit": 10
+    },
+    {
+      "wiki": "enwiki",
+      "title": "2017–18 Real Madrid Baloncesto season",
+      "window": {
+        "start": "2026-11-24 12:40:00",
+        "end": "2026-11-24 12:45:00"
+      },
+      "jumlah_edit": 10
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Lexeme:L1817826",
+      "window": {
+        "start": "2026-11-24 12:50:00",
+        "end": "2026-11-24 12:55:00"
+      },
+      "jumlah_edit": 9
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Lexeme:L1817823",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 9
+    },
+    {
+      "wiki": "arwiki",
+      "title": "الاستخبارات المركزية (فلم)",
+      "window": {
+        "start": "2026-11-24 12:50:00",
+        "end": "2026-11-24 12:55:00"
+      },
+      "jumlah_edit": 9
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Lexeme:L1817825",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 9
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270727",
+      "window": {
+        "start": "2026-11-24 12:50:00",
+        "end": "2026-11-24 12:55:00"
+      },
+      "jumlah_edit": 9
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Lexeme:L1817824",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 9
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Lexeme:L1817827",
+      "window": {
+        "start": "2026-11-24 12:50:00",
+        "end": "2026-11-24 12:55:00"
+      },
+      "jumlah_edit": 9
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270753",
+      "window": {
+        "start": "2026-11-24 13:00:00",
+        "end": "2026-11-24 13:05:00"
+      },
+      "jumlah_edit": 9
+    },
+    {
+      "wiki": "arwiki",
+      "title": "الاحتجاجات خلال النشيد الأمريكي",
+      "window": {
+        "start": "2026-11-24 12:40:00",
+        "end": "2026-11-24 12:45:00"
+      },
+      "jumlah_edit": 9
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270814",
+      "window": {
+        "start": "2026-11-24 13:00:00",
+        "end": "2026-11-24 13:05:00"
+      },
+      "jumlah_edit": 9
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270668",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 8
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270738",
+      "window": {
+        "start": "2026-11-24 12:55:00",
+        "end": "2026-11-24 13:00:00"
+      },
+      "jumlah_edit": 8
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q12810800",
+      "window": {
+        "start": "2026-11-24 13:00:00",
+        "end": "2026-11-24 13:05:00"
+      },
+      "jumlah_edit": 8
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q12810800",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 8
+    },
+    {
+      "wiki": "enwiki",
+      "title": "2010–11 Real Madrid Baloncesto season",
+      "window": {
+        "start": "2026-11-24 13:00:00",
+        "end": "2026-11-24 13:05:00"
+      },
+      "jumlah_edit": 8
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q25468954",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 8
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270741",
+      "window": {
+        "start": "2026-11-24 13:00:00",
+        "end": "2026-11-24 13:05:00"
+      },
+      "jumlah_edit": 8
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q167691",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 8
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142189290",
+      "window": {
+        "start": "2026-11-24 13:00:00",
+        "end": "2026-11-24 13:05:00"
+      },
+      "jumlah_edit": 8
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q85982419",
+      "window": {
+        "start": "2026-11-24 12:50:00",
+        "end": "2026-11-24 12:55:00"
+      },
+      "jumlah_edit": 8
+    },
+    {
+      "wiki": "arwiki",
+      "title": "الاعتداءات الإسرائيلية على الأماكن الدينية خلال الحرب الفلسطينية الإسرائيلية",
+      "window": {
+        "start": "2026-11-24 13:05:00",
+        "end": "2026-11-24 13:10:00"
+      },
+      "jumlah_edit": 8
+    },
+    {
+      "wiki": "arwiki",
+      "title": "الاضطرابات المدنية الألبانية",
+      "window": {
+        "start": "2026-11-24 13:05:00",
+        "end": "2026-11-24 13:10:00"
+      },
+      "jumlah_edit": 8
+    },
+    {
+      "wiki": "arwiki",
+      "title": "الاحتلال الفرنسي لسانتو دومينغو",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 8
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270609",
+      "window": {
+        "start": "2026-11-24 12:40:00",
+        "end": "2026-11-24 12:45:00"
+      },
+      "jumlah_edit": 8
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q142270609",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 8
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q931",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 8
+    },
+    {
+      "wiki": "commonswiki",
+      "title": "File:Butterfly feeding on Singapore daisy 07.jpg",
+      "window": {
+        "start": "2026-11-24 13:00:00",
+        "end": "2026-11-24 13:05:00"
+      },
+      "jumlah_edit": 7
+    },
+    {
+      "wiki": "enwikivoyage",
+      "title": "Kunming",
+      "window": {
+        "start": "2026-11-24 12:45:00",
+        "end": "2026-11-24 12:50:00"
+      },
+      "jumlah_edit": 7
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q1634726",
+      "window": {
+        "start": "2026-11-24 12:55:00",
+        "end": "2026-11-24 13:00:00"
+      },
+      "jumlah_edit": 7
+    },
+    {
+      "wiki": "arwiki",
+      "title": "الاستعمار الروسي للأمريكيتين",
+      "window": {
+        "start": "2026-11-24 12:55:00",
+        "end": "2026-11-24 13:00:00"
+      },
+      "jumlah_edit": 7
+    },
+    {
+      "wiki": "zhwiki",
+      "title": "张成寅",
+      "window": {
+        "start": "2026-11-24 12:55:00",
+        "end": "2026-11-24 13:00:00"
+      },
+      "jumlah_edit": 7
+    },
+    {
+      "wiki": "wikidatawiki",
+      "title": "Q1634726",
+      "window": {
+        "start": "2026-11-24 12:50:00",
+        "end": "2026-11-24 12:55:00"
+      },
+      "jumlah_edit": 7
+    }
+  ],
+  "threshold_k": 4,
+  "p99": 4
+}

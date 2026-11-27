@@ -1,0 +1,75 @@
+{
+  "question": "Soal 4c",
+  "phase": "before_stop",
+  "captured_at_utc": "2026-11-24T07:57:32.396734+00:00",
+  "database": "results/streaming.sqlite",
+  "progress": "results/progress_10s.jsonl",
+  "checkpoint": "Z:/wiki_uts/checkpoint_v2/stream_main",
+  "batch_records": 2,
+  "latest_batch_id": 1,
+  "latest_source_offsets": [
+    {
+      "description": "KafkaV2[Subscribe[wiki_recentchange_raw]]",
+      "start_offset": "{'wiki_recentchange_raw': {'0': 10774, '1': 10818, '2': 10797, '3': 10721, '4': 10676, '5': 10666}}",
+      "end_offset": "{'wiki_recentchange_raw': {'0': 30167, '1': 30395, '2': 30391, '3': 30178, '4': 29959, '5': 29963}}",
+      "num_input_rows": 116601
+    }
+  ],
+  "sqlite_window_rows": 3430,
+  "sqlite_total_edits": 56931,
+  "sqlite_bot_edits": 26517,
+  "sqlite_max_batch_id": 1,
+  "duplicate_window_keys": 0,
+  "stream_runs": [
+    {
+      "run_id": "4ed7d32902fb",
+      "started_at": "2026-11-24T07:52:27.294746+00:00",
+      "stopped_at": null,
+      "status": "running",
+      "checkpoint": "Z:/wiki_uts/checkpoint_v2/stream_main",
+      "trigger_seconds": 10,
+      "source_deduplication": 1,
+      "error": null
+    },
+    {
+      "run_id": "51fb48f80ce5",
+      "started_at": "2026-11-24T07:40:31.170005+00:00",
+      "stopped_at": null,
+      "status": "running",
+      "checkpoint": "Z:/wiki_uts/checkpoint_v2/stream_main",
+      "trigger_seconds": 10,
+      "source_deduplication": 1,
+      "error": null
+    },
+    {
+      "run_id": "ab3765cc979e",
+      "started_at": "2026-11-24T07:36:34.979408+00:00",
+      "stopped_at": null,
+      "status": "running",
+      "checkpoint": "Z:/wiki_uts/checkpoint_v2/stream_main",
+      "trigger_seconds": 10,
+      "source_deduplication": 1,
+      "error": null
+    },
+    {
+      "run_id": "b84a0f667554",
+      "started_at": "2026-11-24T07:33:53.322187+00:00",
+      "stopped_at": null,
+      "status": "running",
+      "checkpoint": "Z:/wiki_uts/checkpoint_v2/stream_main",
+      "trigger_seconds": 10,
+      "source_deduplication": 1,
+      "error": null
+    },
+    {
+      "run_id": "7e0c2fdfe76a",
+      "started_at": "2026-11-24T07:30:44.531428+00:00",
+      "stopped_at": null,
+      "status": "running",
+      "checkpoint": "Z:/wiki_uts/checkpoint_v2/stream_main",
+      "trigger_seconds": 10,
+      "source_deduplication": 1,
+      "error": null
+    }
+  ]
+}

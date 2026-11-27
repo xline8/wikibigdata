@@ -1,0 +1,323 @@
+
+$ C:\spark\bin\spark-submit.cmd --master spark://10.69.151.214:7077 --conf spark.cores.max=16 "D:/Kuliah/Semester 5/BDPAL/UTS/Source Code/wiki_uts_solution/scripts/rdd_analysis.py" --input Z:/wiki_uts/snapshot.jsonl --output "D:/Kuliah/Semester 5/BDPAL/UTS/Source Code/wiki_uts_solution/results/rdd_results.json"
+Access is denied.
+The system cannot find the file C:\Users\Arif.
+The system cannot find the path specified.
+
+$ C:\spark\bin\spark-submit.cmd --master spark://10.69.151.214:7077 --conf spark.cores.max=16 "D:/Kuliah/Semester 5/BDPAL/UTS/Source Code/wiki_uts_solution/scripts/rdd_analysis.py" --input Z:/wiki_uts/snapshot.jsonl --output "D:/Kuliah/Semester 5/BDPAL/UTS/Source Code/wiki_uts_solution/results/rdd_results.json"
+Access is denied.
+The system cannot find the file C:\Users\Arif.
+The system cannot find the path specified.
+
+$ call C:\spark\bin\spark-submit.cmd --master spark://10.69.151.214:7077 --conf spark.cores.max=16 "D:/Kuliah/Semester 5/BDPAL/UTS/Source Code/wiki_uts_solution/scripts/rdd_analysis.py" --input Z:/wiki_uts/snapshot.jsonl --output "D:/Kuliah/Semester 5/BDPAL/UTS/Source Code/wiki_uts_solution/results/rdd_results.json"
+Access is denied.
+The system cannot find the file C:\Users\Arif.
+The system cannot find the path specified.
+
+$ call C:\spark\bin\spark-submit.cmd --master spark://10.69.151.214:7077 --conf spark.cores.max=16 "D:/Kuliah/Semester 5/BDPAL/UTS/Source Code/wiki_uts_solution/scripts/rdd_analysis.py" --input Z:/wiki_uts/snapshot.jsonl --output "D:/Kuliah/Semester 5/BDPAL/UTS/Source Code/wiki_uts_solution/results/rdd_results.json"
+Access is denied.
+The system cannot find the file C:\Users\Arif.
+The system cannot find the path specified.
+
+$ call C:\spark\bin\spark-submit.cmd --master spark://10.69.151.214:7077 --conf spark.cores.max=16 "D:/Kuliah/Semester 5/BDPAL/UTS/Source Code/wiki_uts_solution/scripts/rdd_analysis.py" --input Z:/wiki_uts/snapshot.jsonl --output "D:/Kuliah/Semester 5/BDPAL/UTS/Source Code/wiki_uts_solution/results/rdd_results.json"
+ACTION parse_and_cache_count: 90.345s jobs=1 stages=1 tasks=6
+ACTION glom_partition_counts: 5.513s jobs=1 stages=1 tasks=6
+ACTION top10_human_reduceByKey: 11.445s jobs=1 stages=2 tasks=12
+ACTION top10_human_groupByKey: 9.162s jobs=1 stages=2 tasks=12
+ACTION top10_idwiki_pages: 8.799s jobs=1 stages=2 tasks=12
+ACTION top15_idwiki_comment_words: 8.921s jobs=1 stages=2 tasks=12
+ACTION uncached_count_1: 123.713s jobs=1 stages=1 tasks=6
+ACTION uncached_count_2: 97.471s jobs=1 stages=1 tasks=6
+ACTION cached_cold_count: 70.688s jobs=1 stages=1 tasks=6
+ACTION cached_hot_count: 2.969s jobs=1 stages=1 tasks=6
+RDD LINEAGE:
+(6) PythonRDD[30] at RDD at PythonRDD.scala:59 []
+ |  MapPartitionsRDD[8] at mapPartitions at PythonRDD.scala:171 []
+ |  ShuffledRDD[7] at partitionBy at NativeMethodAccessorImpl.java:0 []
+ +-(6) PairwiseRDD[6] at reduceByKey at D:\Kuliah\Semester 5\BDPAL\UTS\Source Code\wiki_uts_solution\scripts\rdd_analysis.py:78 []
+    |  PythonRDD[5] at reduceByKey at D:\Kuliah\Semester 5\BDPAL\UTS\Source Code\wiki_uts_solution\scripts\rdd_analysis.py:78 []
+    |  PythonRDD[2] at RDD at PythonRDD.scala:59 []
+    |      CachedPartitions: 6; MemorySize: 19.4 MiB; DiskSize: 0.0 B
+    |  Z:/wiki_uts/snapshot.jsonl MapPartitionsRDD[1] at textFile at NativeMethodAccessorImpl.java:0 []
+    |  Z:/wiki_uts/snapshot.jsonl HadoopRDD[0] at textFile at NativeMethodAccessorImpl.java:0 []
+RESULT: D:/Kuliah/Semester 5/BDPAL/UTS/Source Code/wiki_uts_solution/results/rdd_results.json
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/11/16 22:37:19 INFO SparkContext: Running Spark version 4.1.3
+26/11/16 22:37:19 INFO SparkContext: OS info Windows 11, 10.0, amd64
+26/11/16 22:37:19 INFO SparkContext: Java version 21.0.12.1+1-LTS
+26/11/16 22:37:19 INFO ResourceUtils: ==============================================================
+26/11/16 22:37:19 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/16 22:37:19 INFO ResourceUtils: ==============================================================
+26/11/16 22:37:19 INFO SparkContext: Submitted application: rdd_analysis.py
+26/11/16 22:37:19 INFO SecurityManager: Changing view acls to: SYSTEM,Arif Wicaksono
+26/11/16 22:37:19 INFO SecurityManager: Changing modify acls to: SYSTEM,Arif Wicaksono
+26/11/16 22:37:19 INFO SecurityManager: Changing view acls groups to: SYSTEM,Arif Wicaksono
+26/11/16 22:37:19 INFO SecurityManager: Changing modify acls groups to: SYSTEM,Arif Wicaksono
+26/11/16 22:37:19 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: SYSTEM, Arif Wicaksono groups with view permissions: EMPTY; users with modify permissions: SYSTEM, Arif Wicaksono; groups with modify permissions: EMPTY; RPC SSL disabled
+26/11/16 22:37:20 INFO Utils: Successfully started service 'sparkDriver' on port 60208.
+26/11/16 22:37:20 INFO SparkEnv: Registering MapOutputTracker
+26/11/16 22:37:20 INFO SparkEnv: Registering BlockManagerMaster
+26/11/16 22:37:20 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/16 22:37:20 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/16 22:37:20 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/16 22:37:20 INFO DiskBlockManager: Created local directory at C:\BigData\scratch\blockmgr-5783f21a-78a4-4f2b-ac56-5338ef2ebd73
+26/11/16 22:37:20 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/16 22:37:20 INFO JettyUtils: Start Jetty 10.69.151.214:4040 for SparkUI
+26/11/16 22:37:20 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/16 22:37:20 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/16 22:37:20 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/11/16 22:37:20 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/16 22:37:20 INFO SecurityManager: Changing view acls to: SYSTEM,Arif Wicaksono
+26/11/16 22:37:20 INFO SecurityManager: Changing modify acls to: SYSTEM,Arif Wicaksono
+26/11/16 22:37:20 INFO SecurityManager: Changing view acls groups to: SYSTEM,Arif Wicaksono
+26/11/16 22:37:20 INFO SecurityManager: Changing modify acls groups to: SYSTEM,Arif Wicaksono
+26/11/16 22:37:20 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: SYSTEM, Arif Wicaksono groups with view permissions: EMPTY; users with modify permissions: SYSTEM, Arif Wicaksono; groups with modify permissions: EMPTY; RPC SSL disabled
+26/11/16 22:37:20 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://10.69.151.214:7077...
+26/11/16 22:37:20 INFO TransportClientFactory: Successfully created connection to /10.69.151.214:7077 after 35 ms (0 ms spent in bootstraps)
+26/11/16 22:37:20 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261116223720-0004
+26/11/16 22:37:20 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261116223720-0004/0 on worker-20261116215653-10.69.151.83-7078 (10.69.151.83:7078) with 2 core(s)
+26/11/16 22:37:20 INFO StandaloneSchedulerBackend: Granted executor ID app-20261116223720-0004/0 on hostPort 10.69.151.83:7078 with 2 core(s), 2.0 GiB RAM
+26/11/16 22:37:20 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261116223720-0004/1 on worker-20261116215653-10.69.151.83-7078 (10.69.151.83:7078) with 2 core(s)
+26/11/16 22:37:20 INFO StandaloneSchedulerBackend: Granted executor ID app-20261116223720-0004/1 on hostPort 10.69.151.83:7078 with 2 core(s), 2.0 GiB RAM
+26/11/16 22:37:20 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261116223720-0004/2 on worker-20261116194421-10.69.151.1-7078 (10.69.151.1:7078) with 2 core(s)
+26/11/16 22:37:20 INFO StandaloneSchedulerBackend: Granted executor ID app-20261116223720-0004/2 on hostPort 10.69.151.1:7078 with 2 core(s), 2.0 GiB RAM
+26/11/16 22:37:20 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261116223720-0004/3 on worker-20261116194421-10.69.151.1-7078 (10.69.151.1:7078) with 2 core(s)
+26/11/16 22:37:20 INFO StandaloneSchedulerBackend: Granted executor ID app-20261116223720-0004/3 on hostPort 10.69.151.1:7078 with 2 core(s), 2.0 GiB RAM
+26/11/16 22:37:20 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261116223720-0004/4 on worker-20261116191939-10.69.151.132-7078 (10.69.151.132:7078) with 2 core(s)
+26/11/16 22:37:20 INFO StandaloneSchedulerBackend: Granted executor ID app-20261116223720-0004/4 on hostPort 10.69.151.132:7078 with 2 core(s), 2.0 GiB RAM
+26/11/16 22:37:20 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 60210.
+26/11/16 22:37:20 INFO NettyBlockTransferService: Server created on ARIF-MASTER:60210
+26/11/16 22:37:20 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/16 22:37:21 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, ARIF-MASTER, 60210, None)
+26/11/16 22:37:21 INFO BlockManagerMasterEndpoint: Registering block manager ARIF-MASTER:60210 with 1048.8 MiB RAM, BlockManagerId(driver, ARIF-MASTER, 60210, None)
+26/11/16 22:37:21 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, ARIF-MASTER, 60210, None)
+26/11/16 22:37:21 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, ARIF-MASTER, 60210, None)
+26/11/16 22:37:21 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261116223720-0004/0 is now RUNNING
+26/11/16 22:37:21 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261116223720-0004/1 is now RUNNING
+26/11/16 22:37:21 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/11/16 22:42:34 WARN TaskSetManager: Lost task 1.0 in stage 11.0 (TID 67) (10.69.151.1 executor 3): org.apache.spark.api.python.PythonException: Traceback (most recent call last):
+  File "C:\spark\python\lib\pyspark.zip\pyspark\worker.py", line 3386, in main
+    process()
+    ~~~~~~~^^
+  File "C:\spark\python\lib\pyspark.zip\pyspark\worker.py", line 3375, in process
+    out_iter = func(split_index, iterator)
+  File "C:\spark\python\lib\pyspark.zip\pyspark\core\rdd.py", line 5306, in pipeline_func
+  File "C:\spark\python\lib\pyspark.zip\pyspark\core\rdd.py", line 5306, in pipeline_func
+  File "C:\spark\python\lib\pyspark.zip\pyspark\core\rdd.py", line 5306, in pipeline_func
+  File "C:\spark\python\lib\pyspark.zip\pyspark\core\rdd.py", line 705, in func
+  File "C:\spark\python\lib\pyspark.zip\pyspark\core\rdd.py", line 2183, in <lambda>
+  File "C:\spark\python\lib\pyspark.zip\pyspark\core\rdd.py", line 2183, in <genexpr>
+  File "C:\spark\python\lib\pyspark.zip\pyspark\serializers.py", line 569, in load_stream
+    yield self.loads(stream)
+          ~~~~~~~~~~^^^^^^^^
+  File "C:\spark\python\lib\pyspark.zip\pyspark\serializers.py", line 558, in loads
+    length = read_int(stream)
+  File "C:\spark\python\lib\pyspark.zip\pyspark\serializers.py", line 595, in read_int
+    length = stream.read(4)
+  File "C:\Program Files\Python314\Lib\socket.py", line 729, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+TimeoutError: timed out
+
+	at org.apache.spark.api.python.BasePythonRunner$ReaderIterator.handlePythonException(PythonRunner.scala:645)
+	at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:1029)
+	at org.apache.spark.api.python.PythonRunner$$anon$3.read(PythonRunner.scala:1014)
+	at org.apache.spark.api.python.BasePythonRunner$ReaderIterator.hasNext(PythonRunner.scala:596)
+	at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+	at scala.collection.mutable.Growable.addAll(Growable.scala:61)
+	at scala.collection.mutable.Growable.addAll$(Growable.scala:57)
+	at scala.collection.mutable.ArrayBuilder.addAll(ArrayBuilder.scala:75)
+	at scala.collection.IterableOnceOps.toArray(IterableOnce.scala:1528)
+	at scala.collection.IterableOnceOps.toArray$(IterableOnce.scala:1521)
+	at org.apache.spark.InterruptibleIterator.toArray(InterruptibleIterator.scala:28)
+	at org.apache.spark.rdd.RDD.$anonfun$collect$2(RDD.scala:1057)
+	at org.apache.spark.SparkContext.$anonfun$runJob$5(SparkContext.scala:2536)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:180)
+	at org.apache.spark.scheduler.Task.run(Task.scala:147)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:873)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:86)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:83)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:97)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:876)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+
+$ call C:\spark\bin\spark-submit.cmd --master spark://10.69.151.214:7077 --conf spark.cores.max=16 "D:/Kuliah/Semester 5/BDPAL/UTS/Source Code/wiki_uts_solution/scripts/df_sql_analysis.py" --input Z:/wiki_uts/snapshot.jsonl --output "D:/Kuliah/Semester 5/BDPAL/UTS/Source Code/wiki_uts_solution/results/df_results.json"
+QUERY per_minute_top5: 10.5268s, n_rows=425
+[{'minute_utc': datetime.datetime(2026, 11, 16, 21, 19), 'wiki': 'wikidatawiki', 'total_edits': 105}, {'minute_utc': datetime.datetime(2026, 11, 16, 21, 19), 'wiki': 'commonswiki', 'total_edits': 71}, {'minute_utc': datetime.datetime(2026, 11, 16, 21, 19), 'wiki': 'enwiki', 'total_edits': 13}, {'minute_utc': datetime.datetime(2026, 11, 16, 21, 19), 'wiki': 'dewiki', 'total_edits': 6}, {'minute_utc': datetime.datetime(2026, 11, 16, 21, 19), 'wiki': 'frwiki', 'total_edits': 5}, {'minute_utc': datetime.datetime(2026, 11, 16, 21, 18), 'wiki': 'wikidatawiki', 'total_edits': 364}, {'minute_utc': datetime.datetime(2026, 11, 16, 21, 18), 'wiki': 'commonswiki', 'total_edits': 358}, {'minute_utc': datetime.datetime(2026, 11, 16, 21, 18), 'wiki': 'enwiki', 'total_edits': 73}, {'minute_utc': datetime.datetime(2026, 11, 16, 21, 18), 'wiki': 'frwiki', 'total_edits': 21}, {'minute_utc': datetime.datetime(2026, 11, 16, 21, 18), 'wiki': 'dewiki', 'total_edits': 16}]
+QUERY bot_human_pct: 2.5274s, n_rows=249
+[{'wiki': 'wikidatawiki', 'total_edits': 35525, 'bot_edits': 316, 'human_edits': 35209, 'bot_pct': Decimal('0.89'), 'human_pct': Decimal('99.11')}, {'wiki': 'commonswiki', 'total_edits': 28813, 'bot_edits': 12740, 'human_edits': 16073, 'bot_pct': Decimal('44.22'), 'human_pct': Decimal('55.78')}, {'wiki': 'enwiki', 'total_edits': 7580, 'bot_edits': 1113, 'human_edits': 6467, 'bot_pct': Decimal('14.68'), 'human_pct': Decimal('85.32')}, {'wiki': 'frwiki', 'total_edits': 2292, 'bot_edits': 801, 'human_edits': 1491, 'bot_pct': Decimal('34.95'), 'human_pct': Decimal('65.05')}, {'wiki': 'dewiki', 'total_edits': 1757, 'bot_edits': 221, 'human_edits': 1536, 'bot_pct': Decimal('12.58'), 'human_pct': Decimal('87.42')}, {'wiki': 'zhwiki', 'total_edits': 1473, 'bot_edits': 707, 'human_edits': 766, 'bot_pct': Decimal('48.00'), 'human_pct': Decimal('52.00')}, {'wiki': 'arwiki', 'total_edits': 1339, 'bot_edits': 1177, 'human_edits': 162, 'bot_pct': Decimal('87.90'), 'human_pct': Decimal('12.10')}, {'wiki': 'itwiki', 'total_edits': 1172, 'bot_edits': 378, 'human_edits': 794, 'bot_pct': Decimal('32.25'), 'human_pct': Decimal('67.75')}, {'wiki': 'jawiki', 'total_edits': 966, 'bot_edits': 151, 'human_edits': 815, 'bot_pct': Decimal('15.63'), 'human_pct': Decimal('84.37')}, {'wiki': 'urwiki', 'total_edits': 898, 'bot_edits': 727, 'human_edits': 171, 'bot_pct': Decimal('80.96'), 'human_pct': Decimal('19.04')}]
+QUERY byte_changes: 4.2031s, n_rows=2
+[{'type': 'edit', 'n': 95902, 'mean_abs_change': 897.19, 'median_abs_change': 215}, {'type': 'new', 'n': 6469, 'mean_abs_change': 1342.04, 'median_abs_change': 150}]
+QUERY unique_idwiki_editors: 2.4394s, n_rows=10
+[{'title': "D'Academy (musim 8)", 'distinct_editors': 3, 'total_edits': 4}, {'title': 'Harimau Putih Terikat Cinta', 'distinct_editors': 3, 'total_edits': 3}, {'title': 'Keluarga Punaluan', 'distinct_editors': 2, 'total_edits': 7}, {'title': 'Siregar', 'distinct_editors': 2, 'total_edits': 5}, {'title': 'Komando Distrik Militer 0829', 'distinct_editors': 2, 'total_edits': 4}, {'title': 'Decorient', 'distinct_editors': 2, 'total_edits': 3}, {'title': 'Denino', 'distinct_editors': 2, 'total_edits': 2}, {'title': 'Falcon Pictures', 'distinct_editors': 2, 'total_edits': 2}, {'title': 'Max', 'distinct_editors': 2, 'total_edits': 2}, {'title': 'Arif Brata', 'distinct_editors': 2, 'total_edits': 2}]
+RDD vs SQL consistency: {'checked': True, 'mismatches': [], 'consistent': True}
+SPIKES p99=5 threshold(k)=5, max 100 shown=100
+
+EXPLAIN QUERY PLAN (formatted):
+== Physical Plan ==
+AdaptiveSparkPlan (10)
++- TakeOrderedAndProject (9)
+   +- HashAggregate (8)
+      +- Exchange (7)
+         +- HashAggregate (6)
+            +- Project (5)
+               +- Filter (4)
+                  +- InMemoryTableScan (1)
+                        +- InMemoryRelation (2)
+                              +- Scan json  (3)
+
+
+(1) InMemoryTableScan
+Output [5]: [_corrupt_record#12, bot#7, id#0, type#1, wiki#2]
+Arguments: [_corrupt_record#12, bot#7, id#0, type#1, wiki#2], [isnull(_corrupt_record#12), isnotnull(id#0)]
+
+(2) InMemoryRelation
+Arguments: [id#0, type#1, wiki#2, server_name#3, title#4, namespace#5, user#6, bot#7, minor#8, timestamp#9L, length#10, comment#11, _corrupt_record#12], StorageLevel(disk, memory, deserialized, 1 replicas)
+
+(3) Scan json 
+Output [13]: [id#0, type#1, wiki#2, server_name#3, title#4, namespace#5, user#6, bot#7, minor#8, timestamp#9L, length#10, comment#11, _corrupt_record#12]
+Batched: false
+Location: InMemoryFileIndex [file:/Z:/wiki_uts/snapshot.jsonl]
+ReadSchema: struct<id:string,type:string,wiki:string,server_name:string,title:string,namespace:int,user:string,bot:boolean,minor:boolean,timestamp:bigint,length:struct<old:bigint,new:bigint>,comment:string,_corrupt_record:string>
+
+(4) Filter
+Input [5]: [_corrupt_record#12, bot#7, id#0, type#1, wiki#2]
+Condition : (isnull(_corrupt_record#12) AND isnotnull(id#0))
+
+(5) Project
+Output [3]: [type#1, wiki#2, bot#7]
+Input [5]: [_corrupt_record#12, bot#7, id#0, type#1, wiki#2]
+
+(6) HashAggregate
+Input [3]: [type#1, wiki#2, bot#7]
+Keys [2]: [wiki#2, type#1]
+Functions [2]: [partial_count(1), partial_sum(CASE WHEN bot#7 THEN 1 ELSE 0 END)]
+Aggregate Attributes [2]: [count#3381L, sum#3382L]
+Results [4]: [wiki#2, type#1, count#3383L, sum#3384L]
+
+(7) Exchange
+Input [4]: [wiki#2, type#1, count#3383L, sum#3384L]
+Arguments: hashpartitioning(wiki#2, type#1, 40), ENSURE_REQUIREMENTS, [plan_id=1244]
+
+(8) HashAggregate
+Input [4]: [wiki#2, type#1, count#3383L, sum#3384L]
+Keys [2]: [wiki#2, type#1]
+Functions [2]: [count(1), sum(CASE WHEN bot#7 THEN 1 ELSE 0 END)]
+Aggregate Attributes [2]: [count(1)#3184L, sum(CASE WHEN bot#7 THEN 1 ELSE 0 END)#3185L]
+Results [4]: [wiki#2, type#1, count(1)#3184L AS events#3182L, sum(CASE WHEN bot#7 THEN 1 ELSE 0 END)#3185L AS bot_events#3183L]
+
+(9) TakeOrderedAndProject
+Input [4]: [wiki#2, type#1, events#3182L, bot_events#3183L]
+Arguments: 100, [events#3182L DESC NULLS LAST], [wiki#2, type#1, events#3182L, bot_events#3183L]
+
+(10) AdaptiveSparkPlan
+Output [4]: [wiki#2, type#1, events#3182L, bot_events#3183L]
+Arguments: isFinalPlan=false
+
+
+Look for Exchange and partial/final HashAggregate; screenshot Spark SQL tab.
+Optimization shuffle partitions 12->6: 0.9932s -> 0.5928s (not guaranteed faster)
+RESULT: D:/Kuliah/Semester 5/BDPAL/UTS/Source Code/wiki_uts_solution/results/df_results.json
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/11/16 22:48:25 INFO SparkContext: Running Spark version 4.1.3
+26/11/16 22:48:25 INFO SparkContext: OS info Windows 11, 10.0, amd64
+26/11/16 22:48:25 INFO SparkContext: Java version 21.0.12.1+1-LTS
+26/11/16 22:48:25 INFO ResourceUtils: ==============================================================
+26/11/16 22:48:25 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/16 22:48:25 INFO ResourceUtils: ==============================================================
+26/11/16 22:48:25 INFO SparkContext: Submitted application: ST153-DataFrame-SQL
+26/11/16 22:48:25 INFO SecurityManager: Changing view acls to: SYSTEM,Arif Wicaksono
+26/11/16 22:48:25 INFO SecurityManager: Changing modify acls to: SYSTEM,Arif Wicaksono
+26/11/16 22:48:25 INFO SecurityManager: Changing view acls groups to: SYSTEM,Arif Wicaksono
+26/11/16 22:48:25 INFO SecurityManager: Changing modify acls groups to: SYSTEM,Arif Wicaksono
+26/11/16 22:48:25 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: SYSTEM, Arif Wicaksono groups with view permissions: EMPTY; users with modify permissions: SYSTEM, Arif Wicaksono; groups with modify permissions: EMPTY; RPC SSL disabled
+26/11/16 22:48:25 INFO Utils: Successfully started service 'sparkDriver' on port 58692.
+26/11/16 22:48:25 INFO SparkEnv: Registering MapOutputTracker
+26/11/16 22:48:25 INFO SparkEnv: Registering BlockManagerMaster
+26/11/16 22:48:25 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/16 22:48:25 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/16 22:48:25 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/16 22:48:25 INFO DiskBlockManager: Created local directory at C:\BigData\scratch\blockmgr-8c04adc9-a27b-42d4-ae65-2302ce00c0cc
+26/11/16 22:48:25 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/16 22:48:26 INFO JettyUtils: Start Jetty 10.69.151.214:4040 for SparkUI
+26/11/16 22:48:26 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/16 22:48:26 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/16 22:48:26 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/11/16 22:48:26 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/16 22:48:26 INFO SecurityManager: Changing view acls to: SYSTEM,Arif Wicaksono
+26/11/16 22:48:26 INFO SecurityManager: Changing modify acls to: SYSTEM,Arif Wicaksono
+26/11/16 22:48:26 INFO SecurityManager: Changing view acls groups to: SYSTEM,Arif Wicaksono
+26/11/16 22:48:26 INFO SecurityManager: Changing modify acls groups to: SYSTEM,Arif Wicaksono
+26/11/16 22:48:26 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: SYSTEM, Arif Wicaksono groups with view permissions: EMPTY; users with modify permissions: SYSTEM, Arif Wicaksono; groups with modify permissions: EMPTY; RPC SSL disabled
+26/11/16 22:48:26 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://10.69.151.214:7077...
+26/11/16 22:48:26 INFO TransportClientFactory: Successfully created connection to /10.69.151.214:7077 after 43 ms (0 ms spent in bootstraps)
+26/11/16 22:48:26 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261116224826-0005
+26/11/16 22:48:26 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261116224826-0005/0 on worker-20261116215653-10.69.151.83-7078 (10.69.151.83:7078) with 2 core(s)
+26/11/16 22:48:26 INFO StandaloneSchedulerBackend: Granted executor ID app-20261116224826-0005/0 on hostPort 10.69.151.83:7078 with 2 core(s), 2.0 GiB RAM
+26/11/16 22:48:26 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261116224826-0005/1 on worker-20261116215653-10.69.151.83-7078 (10.69.151.83:7078) with 2 core(s)
+26/11/16 22:48:26 INFO StandaloneSchedulerBackend: Granted executor ID app-20261116224826-0005/1 on hostPort 10.69.151.83:7078 with 2 core(s), 2.0 GiB RAM
+26/11/16 22:48:26 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261116224826-0005/2 on worker-20261116194421-10.69.151.1-7078 (10.69.151.1:7078) with 2 core(s)
+26/11/16 22:48:26 INFO StandaloneSchedulerBackend: Granted executor ID app-20261116224826-0005/2 on hostPort 10.69.151.1:7078 with 2 core(s), 2.0 GiB RAM
+26/11/16 22:48:26 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261116224826-0005/3 on worker-20261116194421-10.69.151.1-7078 (10.69.151.1:7078) with 2 core(s)
+26/11/16 22:48:26 INFO StandaloneSchedulerBackend: Granted executor ID app-20261116224826-0005/3 on hostPort 10.69.151.1:7078 with 2 core(s), 2.0 GiB RAM
+26/11/16 22:48:26 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261116224826-0005/4 on worker-20261116191939-10.69.151.132-7078 (10.69.151.132:7078) with 2 core(s)
+26/11/16 22:48:26 INFO StandaloneSchedulerBackend: Granted executor ID app-20261116224826-0005/4 on hostPort 10.69.151.132:7078 with 2 core(s), 2.0 GiB RAM
+26/11/16 22:48:26 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 58694.
+26/11/16 22:48:26 INFO NettyBlockTransferService: Server created on ARIF-MASTER:58694
+26/11/16 22:48:26 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/16 22:48:26 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, ARIF-MASTER, 58694, None)
+26/11/16 22:48:26 INFO BlockManagerMasterEndpoint: Registering block manager ARIF-MASTER:58694 with 1048.8 MiB RAM, BlockManagerId(driver, ARIF-MASTER, 58694, None)
+26/11/16 22:48:26 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, ARIF-MASTER, 58694, None)
+26/11/16 22:48:26 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, ARIF-MASTER, 58694, None)
+26/11/16 22:48:26 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261116224826-0005/0 is now RUNNING
+26/11/16 22:48:26 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261116224826-0005/1 is now RUNNING
+26/11/16 22:48:27 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/11/16 22:48:27 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261116224826-0005/2 is now RUNNING
+26/11/16 22:48:27 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261116224826-0005/3 is now RUNNING
+26/11/16 22:48:27 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261116224826-0005/4 is now RUNNING
+26/11/16 22:49:56 WARN TransportChannelHandler: Exception in connection from /10.69.151.83:58465
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:259)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1139)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:350)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:153)
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.handle(AbstractNioChannel.java:445)
+	at io.netty.channel.nio.NioIoHandler$DefaultNioRegistration.handle(NioIoHandler.java:388)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKey(NioIoHandler.java:596)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeysOptimized(NioIoHandler.java:571)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeys(NioIoHandler.java:512)
+	at io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:484)
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1193)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+26/11/16 22:49:56 WARN TransportChannelHandler: Exception in connection from /10.69.151.83:61857
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:259)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1139)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:350)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:153)
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.handle(AbstractNioChannel.java:445)
+	at io.netty.channel.nio.NioIoHandler$DefaultNioRegistration.handle(NioIoHandler.java:388)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKey(NioIoHandler.java:596)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeysOptimized(NioIoHandler.java:571)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeys(NioIoHandler.java:512)
+	at io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:484)
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1193)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)

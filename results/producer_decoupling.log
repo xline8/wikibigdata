@@ -1,0 +1,617 @@
+acked=250 rate=91.7 msg/s malformed=0 elapsed=3s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=500 rate=157.7 msg/s malformed=10 elapsed=3s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=750 rate=213.7 msg/s malformed=14 elapsed=4s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=1000 rate=261.8 msg/s malformed=19 elapsed=4s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=1250 rate=302.0 msg/s malformed=25 elapsed=4s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=1500 rate=341.5 msg/s malformed=28 elapsed=4s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=1750 rate=363.8 msg/s malformed=32 elapsed=5s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=2000 rate=393.1 msg/s malformed=34 elapsed=5s
+Rejected source event: missing required fields: id
+acked=2250 rate=421.7 msg/s malformed=35 elapsed=5s
+acked=2500 rate=446.5 msg/s malformed=35 elapsed=6s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=2750 rate=466.9 msg/s malformed=39 elapsed=6s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=3000 rate=495.5 msg/s malformed=42 elapsed=6s
+Rejected source event: missing required fields: id
+acked=3250 rate=500.8 msg/s malformed=43 elapsed=6s
+Rejected source event: missing required fields: id
+acked=3500 rate=524.3 msg/s malformed=44 elapsed=7s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=3750 rate=544.0 msg/s malformed=46 elapsed=7s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=4000 rate=566.1 msg/s malformed=50 elapsed=7s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=4250 rate=580.3 msg/s malformed=54 elapsed=7s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=4500 rate=601.4 msg/s malformed=57 elapsed=7s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=4750 rate=597.5 msg/s malformed=60 elapsed=8s
+Rejected source event: missing required fields: id
+acked=5000 rate=623.4 msg/s malformed=61 elapsed=8s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=5250 rate=623.9 msg/s malformed=65 elapsed=8s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=5500 rate=644.3 msg/s malformed=68 elapsed=9s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=5750 rate=658.0 msg/s malformed=72 elapsed=9s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=6000 rate=659.1 msg/s malformed=74 elapsed=9s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=6250 rate=683.8 msg/s malformed=80 elapsed=9s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=6500 rate=698.0 msg/s malformed=85 elapsed=9s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=6750 rate=711.8 msg/s malformed=88 elapsed=9s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=7000 rate=726.3 msg/s malformed=93 elapsed=10s
+acked=7250 rate=737.7 msg/s malformed=93 elapsed=10s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=7500 rate=751.4 msg/s malformed=96 elapsed=10s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=7750 rate=761.9 msg/s malformed=98 elapsed=10s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=8000 rate=779.3 msg/s malformed=100 elapsed=10s
+Rejected source event: missing required fields: id
+acked=8250 rate=765.2 msg/s malformed=101 elapsed=11s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=8500 rate=766.4 msg/s malformed=106 elapsed=11s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=8750 rate=774.8 msg/s malformed=109 elapsed=11s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=9000 rate=788.8 msg/s malformed=118 elapsed=11s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=9250 rate=800.3 msg/s malformed=125 elapsed=12s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=9500 rate=788.8 msg/s malformed=129 elapsed=12s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=9750 rate=807.8 msg/s malformed=133 elapsed=12s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=10000 rate=819.4 msg/s malformed=137 elapsed=12s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=10250 rate=829.7 msg/s malformed=143 elapsed=12s
+acked=10500 rate=838.8 msg/s malformed=143 elapsed=13s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=10750 rate=845.0 msg/s malformed=145 elapsed=13s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=11000 rate=854.4 msg/s malformed=149 elapsed=13s
+acked=11250 rate=858.9 msg/s malformed=149 elapsed=13s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=11500 rate=826.7 msg/s malformed=158 elapsed=14s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=11750 rate=833.0 msg/s malformed=160 elapsed=14s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=12000 rate=843.2 msg/s malformed=167 elapsed=14s
+Rejected source event: missing required fields: id
+acked=12250 rate=853.4 msg/s malformed=168 elapsed=14s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=12500 rate=768.1 msg/s malformed=175 elapsed=16s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=12750 rate=550.3 msg/s malformed=178 elapsed=23s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=13000 rate=391.9 msg/s malformed=181 elapsed=33s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=13250 rate=323.3 msg/s malformed=183 elapsed=41s
+Rejected source event: missing required fields: id
+acked=13500 rate=272.1 msg/s malformed=184 elapsed=50s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=13750 rate=234.0 msg/s malformed=187 elapsed=59s
+acked=14000 rate=211.0 msg/s malformed=187 elapsed=66s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=14250 rate=187.0 msg/s malformed=190 elapsed=76s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=14500 rate=170.9 msg/s malformed=192 elapsed=85s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=14750 rate=155.0 msg/s malformed=195 elapsed=95s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=15000 rate=142.2 msg/s malformed=198 elapsed=106s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=15250 rate=133.7 msg/s malformed=201 elapsed=114s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=15500 rate=124.7 msg/s malformed=215 elapsed=124s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=15750 rate=118.5 msg/s malformed=218 elapsed=133s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=16000 rate=111.9 msg/s malformed=220 elapsed=143s
+Rejected source event: missing required fields: id
+acked=16250 rate=106.7 msg/s malformed=221 elapsed=152s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=16500 rate=103.2 msg/s malformed=226 elapsed=160s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=16750 rate=99.1 msg/s malformed=231 elapsed=169s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=17000 rate=96.0 msg/s malformed=235 elapsed=177s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=17250 rate=92.7 msg/s malformed=238 elapsed=186s
+Rejected source event: missing required fields: id
+acked=17500 rate=90.7 msg/s malformed=239 elapsed=193s
+Rejected source event: missing required fields: id
+acked=17750 rate=88.8 msg/s malformed=240 elapsed=200s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=18000 rate=87.4 msg/s malformed=244 elapsed=206s
+Rejected source event: missing required fields: id
+acked=18250 rate=86.0 msg/s malformed=245 elapsed=212s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=18500 rate=84.5 msg/s malformed=259 elapsed=219s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=18750 rate=82.6 msg/s malformed=261 elapsed=227s
+Rejected source event: missing required fields: id
+acked=19000 rate=80.2 msg/s malformed=262 elapsed=237s
+Rejected source event: missing required fields: id
+acked=19250 rate=79.2 msg/s malformed=263 elapsed=243s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=19500 rate=77.9 msg/s malformed=269 elapsed=250s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=19750 rate=77.1 msg/s malformed=276 elapsed=256s
+Rejected source event: missing required fields: id
+acked=20000 rate=77.5 msg/s malformed=277 elapsed=258s
+Rejected source event: missing required fields: id
+acked=20250 rate=77.8 msg/s malformed=278 elapsed=260s
+Rejected source event: missing required fields: id
+acked=20500 rate=77.5 msg/s malformed=279 elapsed=265s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=20750 rate=76.8 msg/s malformed=286 elapsed=270s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=21000 rate=76.2 msg/s malformed=290 elapsed=276s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=21250 rate=74.9 msg/s malformed=292 elapsed=284s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=21500 rate=74.1 msg/s malformed=297 elapsed=290s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=21750 rate=73.1 msg/s malformed=299 elapsed=297s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=22000 rate=72.5 msg/s malformed=304 elapsed=304s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=22250 rate=71.8 msg/s malformed=306 elapsed=310s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=22500 rate=71.1 msg/s malformed=308 elapsed=317s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=22750 rate=70.4 msg/s malformed=310 elapsed=323s
+Rejected source event: missing required fields: id
+acked=23000 rate=69.4 msg/s malformed=311 elapsed=331s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=23250 rate=69.0 msg/s malformed=314 elapsed=337s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=23500 rate=68.6 msg/s malformed=317 elapsed=343s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=23750 rate=68.2 msg/s malformed=321 elapsed=348s
+Rejected source event: missing required fields: id
+acked=24000 rate=67.6 msg/s malformed=322 elapsed=355s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=24250 rate=67.5 msg/s malformed=324 elapsed=359s
+acked=24500 rate=67.3 msg/s malformed=324 elapsed=364s
+Rejected source event: missing required fields: id
+acked=24750 rate=67.2 msg/s malformed=325 elapsed=368s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=25000 rate=67.1 msg/s malformed=328 elapsed=373s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=25250 rate=66.9 msg/s malformed=331 elapsed=377s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=25500 rate=66.4 msg/s malformed=337 elapsed=384s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=25750 rate=66.0 msg/s malformed=343 elapsed=390s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=26000 rate=65.3 msg/s malformed=345 elapsed=398s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=26250 rate=64.8 msg/s malformed=350 elapsed=405s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=26500 rate=64.2 msg/s malformed=358 elapsed=413s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=26750 rate=63.6 msg/s malformed=365 elapsed=420s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=27000 rate=63.1 msg/s malformed=368 elapsed=428s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=27250 rate=62.6 msg/s malformed=372 elapsed=435s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=27500 rate=62.1 msg/s malformed=375 elapsed=443s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=27750 rate=61.8 msg/s malformed=380 elapsed=449s
+acked=28000 rate=61.7 msg/s malformed=380 elapsed=454s
+acked=28250 rate=61.8 msg/s malformed=380 elapsed=457s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=28500 rate=61.6 msg/s malformed=384 elapsed=463s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=28750 rate=61.3 msg/s malformed=389 elapsed=469s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=29000 rate=60.9 msg/s malformed=393 elapsed=476s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=29250 rate=60.5 msg/s malformed=401 elapsed=484s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=29500 rate=59.8 msg/s malformed=406 elapsed=494s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=29750 rate=59.4 msg/s malformed=415 elapsed=501s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=30000 rate=58.7 msg/s malformed=427 elapsed=511s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=30250 rate=58.1 msg/s malformed=433 elapsed=521s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=30500 rate=58.1 msg/s malformed=438 elapsed=525s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=30750 rate=57.8 msg/s malformed=440 elapsed=532s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=31000 rate=57.6 msg/s malformed=446 elapsed=539s
+Rejected source event: missing required fields: id
+acked=31250 rate=57.3 msg/s malformed=447 elapsed=546s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=31500 rate=56.9 msg/s malformed=450 elapsed=553s
+Rejected source event: missing required fields: id
+acked=31750 rate=56.8 msg/s malformed=451 elapsed=559s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=32000 rate=56.5 msg/s malformed=454 elapsed=567s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=32250 rate=56.3 msg/s malformed=458 elapsed=572s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=32500 rate=56.1 msg/s malformed=460 elapsed=579s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=32750 rate=56.0 msg/s malformed=462 elapsed=585s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=33000 rate=55.9 msg/s malformed=465 elapsed=591s
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+Rejected source event: missing required fields: id
+acked=33250 rate=55.7 msg/s malformed=470 elapsed=597s
+Rejected source event: missing required fields: id
+
+[SOAL 1B] Producer Wikimedia ke Kafka
+Topic: wiki_recentchange_raw
+Pesan dari SSE: 33870
+Pesan lolos normalisasi: 33399
+Pesan mendapat ACK Kafka: 33399
+Pesan gagal: 0
+Malformed/unsupported: 471
+Reconnect: 0
+Durasi (detik): 600.07
+Rate ACK (msg/s): 55.66
+Cursor: results\sse_cursor.txt
+{"source_messages": 33870, "normalized_messages": 33399, "kafka_messages_attempted": 33399, "kafka_messages_acked": 33399, "kafka_messages_failed": 0, "malformed_messages": 471, "reconnects": 0, "pending_messages": 0, "elapsed_s": 600.07, "topic": "wiki_recentchange_raw", "broker": "10.26.250.214:9092", "checkpoint": "results\\sse_cursor.txt", "ack_rate_per_s": 55.66}

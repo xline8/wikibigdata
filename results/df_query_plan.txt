@@ -1,0 +1,61 @@
+== Physical Plan ==
+AdaptiveSparkPlan (10)
++- TakeOrderedAndProject (9)
+   +- HashAggregate (8)
+      +- Exchange (7)
+         +- HashAggregate (6)
+            +- Project (5)
+               +- Filter (4)
+                  +- InMemoryTableScan (1)
+                        +- InMemoryRelation (2)
+                              +- Scan json  (3)
+
+
+(1) InMemoryTableScan
+Output [6]: [_corrupt_record#12, bot#7, id#0, timestamp#9L, type#1, wiki#2]
+Arguments: [_corrupt_record#12, bot#7, id#0, timestamp#9L, type#1, wiki#2], [isnull(_corrupt_record#12), isnotnull(id#0), isnotnull(wiki#2), isnotnull(timestamp#9L)]
+
+(2) InMemoryRelation
+Arguments: [id#0, type#1, wiki#2, server_name#3, title#4, namespace#5, user#6, bot#7, minor#8, timestamp#9L, length#10, comment#11, _corrupt_record#12], StorageLevel(disk, memory, deserialized, 1 replicas)
+
+(3) Scan json 
+Output [13]: [id#0, type#1, wiki#2, server_name#3, title#4, namespace#5, user#6, bot#7, minor#8, timestamp#9L, length#10, comment#11, _corrupt_record#12]
+Batched: false
+Location: InMemoryFileIndex [file:/Z:/wiki_uts/snapshot.jsonl]
+ReadSchema: struct<id:string,type:string,wiki:string,server_name:string,title:string,namespace:int,user:string,bot:boolean,minor:boolean,timestamp:bigint,length:struct<old:bigint,new:bigint>,comment:string,_corrupt_record:string>
+
+(4) Filter
+Input [6]: [_corrupt_record#12, bot#7, id#0, timestamp#9L, type#1, wiki#2]
+Condition : (((isnull(_corrupt_record#12) AND isnotnull(id#0)) AND isnotnull(wiki#2)) AND isnotnull(timestamp#9L))
+
+(5) Project
+Output [3]: [type#1, wiki#2, bot#7]
+Input [6]: [_corrupt_record#12, bot#7, id#0, timestamp#9L, type#1, wiki#2]
+
+(6) HashAggregate
+Input [3]: [type#1, wiki#2, bot#7]
+Keys [2]: [wiki#2, type#1]
+Functions [2]: [partial_count(1), partial_sum(CASE WHEN bot#7 THEN 1 ELSE 0 END)]
+Aggregate Attributes [2]: [count#3725L, sum#3726L]
+Results [4]: [wiki#2, type#1, count#3727L, sum#3728L]
+
+(7) Exchange
+Input [4]: [wiki#2, type#1, count#3727L, sum#3728L]
+Arguments: hashpartitioning(wiki#2, type#1, 40), ENSURE_REQUIREMENTS, [plan_id=1276]
+
+(8) HashAggregate
+Input [4]: [wiki#2, type#1, count#3727L, sum#3728L]
+Keys [2]: [wiki#2, type#1]
+Functions [2]: [count(1), sum(CASE WHEN bot#7 THEN 1 ELSE 0 END)]
+Aggregate Attributes [2]: [count(1)#3528L, sum(CASE WHEN bot#7 THEN 1 ELSE 0 END)#3529L]
+Results [4]: [wiki#2, type#1, count(1)#3528L AS events#3526L, sum(CASE WHEN bot#7 THEN 1 ELSE 0 END)#3529L AS bot_events#3527L]
+
+(9) TakeOrderedAndProject
+Input [4]: [wiki#2, type#1, events#3526L, bot_events#3527L]
+Arguments: 100, [events#3526L DESC NULLS LAST], [wiki#2, type#1, events#3526L, bot_events#3527L]
+
+(10) AdaptiveSparkPlan
+Output [4]: [wiki#2, type#1, events#3526L, bot_events#3527L]
+Arguments: isFinalPlan=false
+
+

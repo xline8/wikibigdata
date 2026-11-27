@@ -1,0 +1,25 @@
+{
+  "question": "Soal 4b",
+  "files": [
+    {
+      "file": "results/progress_10s.jsonl",
+      "total_batches": 3,
+      "batches_with_input": 3,
+      "empty_batches": 0,
+      "mean_input_rows_per_sec": 0.0,
+      "mean_processed_rows_per_sec": 201.47,
+      "mean_batch_duration_ms": 163990.67,
+      "total_input_rows": 117286
+    },
+    {
+      "file": "results/progress_30s.jsonl",
+      "total_batches": 2,
+      "batches_with_input": 2,
+      "empty_batches": 0,
+      "mean_input_rows_per_sec": 0.0,
+      "mean_processed_rows_per_sec": 22.05,
+      "mean_batch_duration_ms": 161961.0,
+      "total_input_rows": 5876
+    }
+  ]
+}

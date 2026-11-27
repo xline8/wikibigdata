@@ -1,0 +1,88 @@
+{
+  "question": "Soal 1c",
+  "phase": "audit",
+  "captured_at_utc": "2026-11-24T06:08:20.773450+00:00",
+  "topic": "wiki_recentchange_raw",
+  "broker": "10.26.250.214:9092",
+  "group": "wiki-monitor-decoupling",
+  "database": "results\\decoupling.sqlite",
+  "partitions": {
+    "0": {
+      "earliest": 0,
+      "committed_next_offset": 9082,
+      "end_next_offset": 9082,
+      "persisted_offsets": 9082,
+      "missing_offsets": 0,
+      "backlog": 0
+    },
+    "1": {
+      "earliest": 0,
+      "committed_next_offset": 9114,
+      "end_next_offset": 9114,
+      "persisted_offsets": 9114,
+      "missing_offsets": 0,
+      "backlog": 0
+    },
+    "2": {
+      "earliest": 0,
+      "committed_next_offset": 9138,
+      "end_next_offset": 9138,
+      "persisted_offsets": 9138,
+      "missing_offsets": 0,
+      "backlog": 0
+    },
+    "3": {
+      "earliest": 0,
+      "committed_next_offset": 9054,
+      "end_next_offset": 9054,
+      "persisted_offsets": 9054,
+      "missing_offsets": 0,
+      "backlog": 0
+    },
+    "4": {
+      "earliest": 0,
+      "committed_next_offset": 9018,
+      "end_next_offset": 9018,
+      "persisted_offsets": 9018,
+      "missing_offsets": 0,
+      "backlog": 0
+    },
+    "5": {
+      "earliest": 0,
+      "committed_next_offset": 9026,
+      "end_next_offset": 9026,
+      "persisted_offsets": 9026,
+      "missing_offsets": 0,
+      "backlog": 0
+    }
+  },
+  "missing_offsets_before_committed_frontier": 0,
+  "backlog_not_yet_consumed": 0,
+  "processed_offsets": 54432,
+  "unique_events": 54432,
+  "duplicate_source_keys": 0,
+  "consumer_runs": [
+    {
+      "run_id": "6846165c6c0e",
+      "group_id": "wiki-monitor-decoupling",
+      "started_at": "2026-11-24T06:00:37.459141+00:00",
+      "stopped_at": null,
+      "status": "running",
+      "events_seen": 0,
+      "unique_inserted": 0,
+      "duplicates": 0,
+      "error": null
+    },
+    {
+      "run_id": "f5b527e2c2a9",
+      "group_id": "wiki-monitor-decoupling",
+      "started_at": "2026-11-24T05:58:00.132828+00:00",
+      "stopped_at": null,
+      "status": "running",
+      "events_seen": 0,
+      "unique_inserted": 0,
+      "duplicates": 0,
+      "error": null
+    }
+  ]
+}

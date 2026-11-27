@@ -1,0 +1,824 @@
+{
+  "question": "Soal 2",
+  "snapshot_lines": 54432,
+  "broken_json_lines": 0,
+  "valid_lines": 54432,
+  "partitioning": {
+    "count": 6,
+    "element_counts": [
+      9021,
+      9040,
+      9087,
+      9069,
+      9085,
+      9130
+    ],
+    "minimum": 9021,
+    "maximum": 9130,
+    "average": 9072.0,
+    "max_to_min_ratio": 1.012
+  },
+  "top10_human_wikis": [
+    {
+      "wiki": "wikidatawiki",
+      "human_edits": 5187
+    },
+    {
+      "wiki": "commonswiki",
+      "human_edits": 3279
+    },
+    {
+      "wiki": "enwiki",
+      "human_edits": 2479
+    },
+    {
+      "wiki": "jawiki",
+      "human_edits": 177
+    },
+    {
+      "wiki": "zhwiki",
+      "human_edits": 156
+    },
+    {
+      "wiki": "dewiki",
+      "human_edits": 129
+    },
+    {
+      "wiki": "hewiki",
+      "human_edits": 128
+    },
+    {
+      "wiki": "ruwiki",
+      "human_edits": 126
+    },
+    {
+      "wiki": "enwiktionary",
+      "human_edits": 111
+    },
+    {
+      "wiki": "eswiki",
+      "human_edits": 111
+    }
+  ],
+  "top10_idwiki_pages": [
+    {
+      "title": "Toy Story 5",
+      "edits": 10
+    },
+    {
+      "title": "Daftar karakter Toy Story",
+      "edits": 9
+    },
+    {
+      "title": "Liga Champions Dua AFC 2026–2027",
+      "edits": 4
+    },
+    {
+      "title": "Alpha Drive One",
+      "edits": 2
+    },
+    {
+      "title": "D'Academy (musim 8)",
+      "edits": 2
+    },
+    {
+      "title": "Lucia Rijker",
+      "edits": 2
+    },
+    {
+      "title": "Pengguna:Jossisad",
+      "edits": 2
+    },
+    {
+      "title": "Wonder Man (miniseri)",
+      "edits": 2
+    },
+    {
+      "title": "Air liur",
+      "edits": 1
+    },
+    {
+      "title": "Chevrolet Tahoe",
+      "edits": 1
+    }
+  ],
+  "top15_idwiki_words": [
+    {
+      "word": "bola",
+      "frequency": 45
+    },
+    {
+      "word": "sepak",
+      "frequency": 45
+    },
+    {
+      "word": "top",
+      "frequency": 44
+    },
+    {
+      "word": "via",
+      "frequency": 43
+    },
+    {
+      "word": "biografi",
+      "frequency": 42
+    },
+    {
+      "word": "ganti",
+      "frequency": 42
+    },
+    {
+      "word": "info",
+      "frequency": 42
+    },
+    {
+      "word": "jwb",
+      "frequency": 42
+    },
+    {
+      "word": "kotak",
+      "frequency": 42
+    },
+    {
+      "word": "parameter",
+      "frequency": 42
+    },
+    {
+      "word": "templat",
+      "frequency": 42
+    },
+    {
+      "word": "usang",
+      "frequency": 42
+    },
+    {
+      "word": "altered",
+      "frequency": 13
+    },
+    {
+      "word": "iabot",
+      "frequency": 13
+    },
+    {
+      "word": "needing",
+      "frequency": 13
+    }
+  ],
+  "reduce_vs_group": {
+    "same_result": true,
+    "reduceByKey": {
+      "label": "top10_human_wikis_reduceByKey",
+      "purpose": "Soal 2b/2c: ranking wiki dengan reduceByKey",
+      "seconds": 332.838,
+      "jobs": 1,
+      "stages": 2,
+      "tasks": 3,
+      "spark_job_ids": [
+        2
+      ],
+      "spark_stage_ids": [
+        2,
+        3
+      ]
+    },
+    "groupByKey": {
+      "label": "top10_human_wikis_groupByKey",
+      "purpose": "Soal 2c: ranking wiki dengan groupByKey lalu mapValues(sum)",
+      "seconds": 16.9242,
+      "jobs": 1,
+      "stages": 2,
+      "tasks": 12,
+      "spark_job_ids": [
+        3
+      ],
+      "spark_stage_ids": [
+        4,
+        5
+      ]
+    }
+  },
+  "lineage": "(6) PythonRDD[30] at RDD at PythonRDD.scala:59 []\n |  MapPartitionsRDD[8] at mapPartitions at PythonRDD.scala:171 []\n |  ShuffledRDD[7] at partitionBy at NativeMethodAccessorImpl.java:0 []\n +-(6) PairwiseRDD[6] at reduceByKey at D:\\Kuliah\\Semester 5\\BDPAL\\UTS\\Source Code\\wiki_uts_solution\\scripts\\rdd_analysis.py:221 []\n    |  PythonRDD[5] at reduceByKey at D:\\Kuliah\\Semester 5\\BDPAL\\UTS\\Source Code\\wiki_uts_solution\\scripts\\rdd_analysis.py:221 []\n    |  PythonRDD[2] at RDD at PythonRDD.scala:59 []\n    |      CachedPartitions: 6; MemorySize: 5.5 MiB; DiskSize: 0.0 B\n    |  Z:/wiki_uts/snapshot.jsonl MapPartitionsRDD[1] at textFile at NativeMethodAccessorImpl.java:0 []\n    |  Z:/wiki_uts/snapshot.jsonl HadoopRDD[0] at textFile at NativeMethodAccessorImpl.java:0 []",
+  "operation_classification": {
+    "map": {
+      "kind": "narrow",
+      "reason": "setiap record diproses pada partition asal"
+    },
+    "filter": {
+      "kind": "narrow",
+      "reason": "record tidak perlu berpindah partition"
+    },
+    "flatMap": {
+      "kind": "narrow",
+      "reason": "record diubah menjadi beberapa output lokal"
+    },
+    "reduceByKey": {
+      "kind": "wide",
+      "reason": "nilai dengan key sama dikumpulkan melalui shuffle"
+    },
+    "groupByKey": {
+      "kind": "wide",
+      "reason": "semua nilai untuk key dikirim melalui shuffle"
+    },
+    "takeOrdered": {
+      "kind": "action",
+      "reason": "memicu eksekusi RDD dan mengembalikan hasil ke driver"
+    }
+  },
+  "metrics": {
+    "parse_and_count": {
+      "label": "parse_and_count",
+      "purpose": "Soal 2a: hitung baris dan accumulator JSON rusak",
+      "seconds": 29.2832,
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6,
+      "spark_job_ids": [
+        0
+      ],
+      "spark_stage_ids": [
+        0
+      ]
+    },
+    "partition_distribution": {
+      "label": "partition_distribution",
+      "purpose": "Soal 2a: hitung isi setiap partition dengan glom",
+      "seconds": 4.3324,
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6,
+      "spark_job_ids": [
+        1
+      ],
+      "spark_stage_ids": [
+        1
+      ]
+    },
+    "top10_human_wikis_reduceByKey": {
+      "label": "top10_human_wikis_reduceByKey",
+      "purpose": "Soal 2b/2c: ranking wiki dengan reduceByKey",
+      "seconds": 332.838,
+      "jobs": 1,
+      "stages": 2,
+      "tasks": 3,
+      "spark_job_ids": [
+        2
+      ],
+      "spark_stage_ids": [
+        2,
+        3
+      ]
+    },
+    "top10_human_wikis_groupByKey": {
+      "label": "top10_human_wikis_groupByKey",
+      "purpose": "Soal 2c: ranking wiki dengan groupByKey lalu mapValues(sum)",
+      "seconds": 16.9242,
+      "jobs": 1,
+      "stages": 2,
+      "tasks": 12,
+      "spark_job_ids": [
+        3
+      ],
+      "spark_stage_ids": [
+        4,
+        5
+      ]
+    },
+    "top10_idwiki_pages": {
+      "label": "top10_idwiki_pages",
+      "purpose": "Soal 2b: top halaman idwiki",
+      "seconds": 11.5513,
+      "jobs": 1,
+      "stages": 2,
+      "tasks": 12,
+      "spark_job_ids": [
+        4
+      ],
+      "spark_stage_ids": [
+        6,
+        7
+      ]
+    },
+    "top15_idwiki_comment_words": {
+      "label": "top15_idwiki_comment_words",
+      "purpose": "Soal 2b: top kata komentar idwiki setelah stopwords",
+      "seconds": 11.15,
+      "jobs": 1,
+      "stages": 2,
+      "tasks": 12,
+      "spark_job_ids": [
+        5
+      ],
+      "spark_stage_ids": [
+        8,
+        9
+      ]
+    },
+    "uncached_1": {
+      "label": "uncached_1",
+      "purpose": "Soal 2d: action pertama tanpa cache",
+      "seconds": 16.9877,
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6,
+      "spark_job_ids": [
+        6
+      ],
+      "spark_stage_ids": [
+        10
+      ]
+    },
+    "uncached_2": {
+      "label": "uncached_2",
+      "purpose": "Soal 2d: action kedua tanpa cache",
+      "seconds": 10.133,
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6,
+      "spark_job_ids": [
+        7
+      ],
+      "spark_stage_ids": [
+        11
+      ]
+    },
+    "cached_cold": {
+      "label": "cached_cold",
+      "purpose": "Soal 2d: action pertama dengan cache",
+      "seconds": 10.2667,
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6,
+      "spark_job_ids": [
+        8
+      ],
+      "spark_stage_ids": [
+        12
+      ]
+    },
+    "cached_hot": {
+      "label": "cached_hot",
+      "purpose": "Soal 2d: action kedua dengan cache",
+      "seconds": 5.6964,
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6,
+      "spark_job_ids": [
+        9
+      ],
+      "spark_stage_ids": [
+        13
+      ]
+    }
+  },
+  "action_metrics": [
+    {
+      "label": "parse_and_count",
+      "purpose": "Soal 2a: hitung baris dan accumulator JSON rusak",
+      "seconds": 29.2832,
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6,
+      "spark_job_ids": [
+        0
+      ],
+      "spark_stage_ids": [
+        0
+      ]
+    },
+    {
+      "label": "partition_distribution",
+      "purpose": "Soal 2a: hitung isi setiap partition dengan glom",
+      "seconds": 4.3324,
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6,
+      "spark_job_ids": [
+        1
+      ],
+      "spark_stage_ids": [
+        1
+      ]
+    },
+    {
+      "label": "top10_human_wikis_reduceByKey",
+      "purpose": "Soal 2b/2c: ranking wiki dengan reduceByKey",
+      "seconds": 332.838,
+      "jobs": 1,
+      "stages": 2,
+      "tasks": 3,
+      "spark_job_ids": [
+        2
+      ],
+      "spark_stage_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "label": "top10_human_wikis_groupByKey",
+      "purpose": "Soal 2c: ranking wiki dengan groupByKey lalu mapValues(sum)",
+      "seconds": 16.9242,
+      "jobs": 1,
+      "stages": 2,
+      "tasks": 12,
+      "spark_job_ids": [
+        3
+      ],
+      "spark_stage_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "top10_idwiki_pages",
+      "purpose": "Soal 2b: top halaman idwiki",
+      "seconds": 11.5513,
+      "jobs": 1,
+      "stages": 2,
+      "tasks": 12,
+      "spark_job_ids": [
+        4
+      ],
+      "spark_stage_ids": [
+        6,
+        7
+      ]
+    },
+    {
+      "label": "top15_idwiki_comment_words",
+      "purpose": "Soal 2b: top kata komentar idwiki setelah stopwords",
+      "seconds": 11.15,
+      "jobs": 1,
+      "stages": 2,
+      "tasks": 12,
+      "spark_job_ids": [
+        5
+      ],
+      "spark_stage_ids": [
+        8,
+        9
+      ]
+    },
+    {
+      "label": "uncached_1",
+      "purpose": "Soal 2d: action pertama tanpa cache",
+      "seconds": 16.9877,
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6,
+      "spark_job_ids": [
+        6
+      ],
+      "spark_stage_ids": [
+        10
+      ]
+    },
+    {
+      "label": "uncached_2",
+      "purpose": "Soal 2d: action kedua tanpa cache",
+      "seconds": 10.133,
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6,
+      "spark_job_ids": [
+        7
+      ],
+      "spark_stage_ids": [
+        11
+      ]
+    },
+    {
+      "label": "cached_cold",
+      "purpose": "Soal 2d: action pertama dengan cache",
+      "seconds": 10.2667,
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6,
+      "spark_job_ids": [
+        8
+      ],
+      "spark_stage_ids": [
+        12
+      ]
+    },
+    {
+      "label": "cached_hot",
+      "purpose": "Soal 2d: action kedua dengan cache",
+      "seconds": 5.6964,
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6,
+      "spark_job_ids": [
+        9
+      ],
+      "spark_stage_ids": [
+        13
+      ]
+    }
+  ],
+  "job_stage_task_table": [
+    {
+      "action": "parse_and_count",
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6
+    },
+    {
+      "action": "partition_distribution",
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6
+    },
+    {
+      "action": "top10_human_wikis_reduceByKey",
+      "jobs": 1,
+      "stages": 2,
+      "tasks": 3
+    },
+    {
+      "action": "top10_human_wikis_groupByKey",
+      "jobs": 1,
+      "stages": 2,
+      "tasks": 12
+    },
+    {
+      "action": "top10_idwiki_pages",
+      "jobs": 1,
+      "stages": 2,
+      "tasks": 12
+    },
+    {
+      "action": "top15_idwiki_comment_words",
+      "jobs": 1,
+      "stages": 2,
+      "tasks": 12
+    },
+    {
+      "action": "uncached_1",
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6
+    },
+    {
+      "action": "uncached_2",
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6
+    },
+    {
+      "action": "cached_cold",
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6
+    },
+    {
+      "action": "cached_hot",
+      "jobs": 1,
+      "stages": 1,
+      "tasks": 6
+    }
+  ],
+  "action_stage_ids": {
+    "parse_and_count": [
+      0
+    ],
+    "partition_distribution": [
+      1
+    ],
+    "top10_human_wikis_reduceByKey": [
+      2,
+      3
+    ],
+    "top10_human_wikis_groupByKey": [
+      4,
+      5
+    ],
+    "top10_idwiki_pages": [
+      6,
+      7
+    ],
+    "top15_idwiki_comment_words": [
+      8,
+      9
+    ],
+    "uncached_1": [
+      10
+    ],
+    "uncached_2": [
+      11
+    ],
+    "cached_cold": [
+      12
+    ],
+    "cached_hot": [
+      13
+    ]
+  },
+  "event_log_files": [
+    "D:\\Kuliah\\Semester 5\\BDPAL\\UTS\\Source Code\\wiki_uts_solution\\results\\spark-events\\rdd\\eventlog_v2_app-20261124133727-0000\\events_1_app-20261124133727-0000"
+  ],
+  "shuffle_metrics": {
+    "parse_and_count": {
+      "status": "available",
+      "stages": {
+        "0": {
+          "stage_attempt_id": 0,
+          "tasks": 6,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 0,
+      "shuffle_read_records": 0,
+      "shuffle_write_records": 0
+    },
+    "partition_distribution": {
+      "status": "available",
+      "stages": {
+        "1": {
+          "stage_attempt_id": 0,
+          "tasks": 6,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 0,
+      "shuffle_read_records": 0,
+      "shuffle_write_records": 0
+    },
+    "top10_human_wikis_reduceByKey": {
+      "status": "available",
+      "stages": {
+        "2": {
+          "stage_attempt_id": 2,
+          "tasks": 2,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 2548,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 23
+        },
+        "3": {
+          "stage_attempt_id": 2,
+          "tasks": 1,
+          "shuffle_read_bytes": 1336,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 9,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 1336,
+      "shuffle_write_bytes": 2548,
+      "shuffle_read_records": 9,
+      "shuffle_write_records": 23
+    },
+    "top10_human_wikis_groupByKey": {
+      "status": "available",
+      "stages": {
+        "4": {
+          "stage_attempt_id": 0,
+          "tasks": 6,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 8117,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 60
+        },
+        "5": {
+          "stage_attempt_id": 0,
+          "tasks": 6,
+          "shuffle_read_bytes": 8117,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 60,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 8117,
+      "shuffle_write_bytes": 8117,
+      "shuffle_read_records": 60,
+      "shuffle_write_records": 60
+    },
+    "top10_idwiki_pages": {
+      "status": "available",
+      "stages": {
+        "6": {
+          "stage_attempt_id": 0,
+          "tasks": 6,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 4597,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 33
+        },
+        "7": {
+          "stage_attempt_id": 0,
+          "tasks": 6,
+          "shuffle_read_bytes": 4597,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 33,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 4597,
+      "shuffle_write_bytes": 4597,
+      "shuffle_read_records": 33,
+      "shuffle_write_records": 33
+    },
+    "top15_idwiki_comment_words": {
+      "status": "available",
+      "stages": {
+        "8": {
+          "stage_attempt_id": 0,
+          "tasks": 6,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 4463,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 36
+        },
+        "9": {
+          "stage_attempt_id": 0,
+          "tasks": 6,
+          "shuffle_read_bytes": 4463,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 36,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 4463,
+      "shuffle_write_bytes": 4463,
+      "shuffle_read_records": 36,
+      "shuffle_write_records": 36
+    },
+    "uncached_1": {
+      "status": "available",
+      "stages": {
+        "10": {
+          "stage_attempt_id": 0,
+          "tasks": 6,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 0,
+      "shuffle_read_records": 0,
+      "shuffle_write_records": 0
+    },
+    "uncached_2": {
+      "status": "available",
+      "stages": {
+        "11": {
+          "stage_attempt_id": 0,
+          "tasks": 6,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 0,
+      "shuffle_read_records": 0,
+      "shuffle_write_records": 0
+    },
+    "cached_cold": {
+      "status": "available",
+      "stages": {
+        "12": {
+          "stage_attempt_id": 0,
+          "tasks": 6,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 0,
+      "shuffle_read_records": 0,
+      "shuffle_write_records": 0
+    },
+    "cached_hot": {
+      "status": "available",
+      "stages": {
+        "13": {
+          "stage_attempt_id": 0,
+          "tasks": 6,
+          "shuffle_read_bytes": 0,
+          "shuffle_write_bytes": 0,
+          "shuffle_read_records": 0,
+          "shuffle_write_records": 0
+        }
+      },
+      "shuffle_read_bytes": 0,
+      "shuffle_write_bytes": 0,
+      "shuffle_read_records": 0,
+      "shuffle_write_records": 0
+    }
+  }
+}

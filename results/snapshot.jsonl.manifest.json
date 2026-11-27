@@ -1,0 +1,43 @@
+{
+  "created_at_utc": "2026-11-24T06:36:59.115660+00:00",
+  "topic": "wiki_recentchange_raw",
+  "broker": "10.26.250.214:9092",
+  "output": "Z:/wiki_uts/snapshot.jsonl",
+  "requested_max_records": 200000,
+  "available_records_at_start": 54432,
+  "records_exported": 54432,
+  "partition_counts": {
+    "0": 9082,
+    "1": 9114,
+    "2": 9138,
+    "3": 9054,
+    "4": 9018,
+    "5": 9026
+  },
+  "watermarks": {
+    "0": {
+      "earliest": 0,
+      "next_offset": 9082
+    },
+    "1": {
+      "earliest": 0,
+      "next_offset": 9114
+    },
+    "2": {
+      "earliest": 0,
+      "next_offset": 9138
+    },
+    "3": {
+      "earliest": 0,
+      "next_offset": 9054
+    },
+    "4": {
+      "earliest": 0,
+      "next_offset": 9018
+    },
+    "5": {
+      "earliest": 0,
+      "next_offset": 9026
+    }
+  }
+}
